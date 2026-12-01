@@ -1,0 +1,3710 @@
+{
+  "metadata": {
+    "checkedAt": "2026-11-16",
+    "timezone": "Asia/Seoul",
+    "effectiveFrom": "2026-08-22",
+    "status": "official_standard_timetable",
+    "isRealtime": false,
+    "sources": [
+      {
+        "name": "수인분당선 전동열차 시각표(2026.8.22.부터)",
+        "url": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/21/202608211a02345f4b6660.xlsx",
+        "boardUrl": "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+      },
+      {
+        "name": "4호선 전동열차 시각표(2026.8.22.부터)",
+        "url": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/21/202608211a02345bad7920.xlsx",
+        "boardUrl": "https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable"
+      }
+    ],
+    "notes": [
+      "코레일 공식 XLSX에서 한대앞 출발 행과 동일 열차의 목적역 도착 행을 직접 추출했습니다.",
+      "수인분당선 원문 표기는 수원역을 신수원으로 줄여 표시합니다. 출력에서는 수원으로 정규화했습니다.",
+      "4호선은 동작까지 운행하는 열차만 포함합니다. 사당 등 중간역 종착 열차는 제외됩니다.",
+      "휴일 데이터는 원문 휴일상행/휴일(상) 시트이며, 임시·운휴·지연 반영 전 표준 계획 시각입니다.",
+      "공식 게시판에 2026-10-30부터 파업 종료 시까지 임시 열차 공지가 있으나, 첨부파일을 확인한 결과 추가편은 수인분당 인천→오이도·죽전↔고색 등으로 본 한대앞→수원 구간 추가편은 없습니다.",
+      "시각은 초까지 보존했습니다. 00시대는 전날 영업일 기준 24시대로 정규화했습니다.",
+      "고속터미널까지의 계산에는 동작 4→9호선 이동 및 9호선 실제 시간표와 터미널 이동 시간이 추가로 필요합니다."
+    ]
+  },
+  "segments": {
+    "suin": {
+      "name": "수인분당선",
+      "origin": "한대앞",
+      "destination": "수원",
+      "direction": "수원·왕십리 방면",
+      "sourceUrl": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/21/202608211a02345f4b6660.xlsx",
+      "effectiveFrom": "2026-08-22",
+      "calendar": "weekday/holiday from original KORAIL workbook",
+      "weekday": [
+        {
+          "train": "K6500",
+          "departure": "05:54:30",
+          "arrival": "06:16:30",
+          "departureSeconds": 21270,
+          "arrivalSeconds": 22590,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6502",
+          "departure": "06:17:30",
+          "arrival": "06:39:30",
+          "departureSeconds": 22650,
+          "arrivalSeconds": 23970,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6504",
+          "departure": "06:46:30",
+          "arrival": "07:10:00",
+          "departureSeconds": 24390,
+          "arrivalSeconds": 25800,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6506",
+          "departure": "07:03:00",
+          "arrival": "07:25:00",
+          "departureSeconds": 25380,
+          "arrivalSeconds": 26700,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6508",
+          "departure": "07:20:00",
+          "arrival": "07:42:00",
+          "departureSeconds": 26400,
+          "arrivalSeconds": 27720,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6510",
+          "departure": "07:35:00",
+          "arrival": "07:57:00",
+          "departureSeconds": 27300,
+          "arrivalSeconds": 28620,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6512",
+          "departure": "07:52:00",
+          "arrival": "08:14:00",
+          "departureSeconds": 28320,
+          "arrivalSeconds": 29640,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6514",
+          "departure": "08:02:00",
+          "arrival": "08:25:00",
+          "departureSeconds": 28920,
+          "arrivalSeconds": 30300,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6516",
+          "departure": "08:15:00",
+          "arrival": "08:39:00",
+          "departureSeconds": 29700,
+          "arrivalSeconds": 31140,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6518",
+          "departure": "08:34:00",
+          "arrival": "08:56:00",
+          "departureSeconds": 30840,
+          "arrivalSeconds": 32160,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6520",
+          "departure": "08:49:00",
+          "arrival": "09:11:00",
+          "departureSeconds": 31740,
+          "arrivalSeconds": 33060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6522",
+          "departure": "09:05:00",
+          "arrival": "09:27:00",
+          "departureSeconds": 32700,
+          "arrivalSeconds": 34020,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6524",
+          "departure": "09:17:00",
+          "arrival": "09:39:00",
+          "departureSeconds": 33420,
+          "arrivalSeconds": 34740,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6526",
+          "departure": "09:28:00",
+          "arrival": "09:50:00",
+          "departureSeconds": 34080,
+          "arrivalSeconds": 35400,
+          "destination": "죽전"
+        },
+        {
+          "train": "K6528",
+          "departure": "09:47:00",
+          "arrival": "10:09:00",
+          "departureSeconds": 35220,
+          "arrivalSeconds": 36540,
+          "destination": "청량리"
+        },
+        {
+          "train": "K6530",
+          "departure": "10:04:00",
+          "arrival": "10:26:00",
+          "departureSeconds": 36240,
+          "arrivalSeconds": 37560,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6532",
+          "departure": "10:29:00",
+          "arrival": "10:51:00",
+          "departureSeconds": 37740,
+          "arrivalSeconds": 39060,
+          "destination": "청량리"
+        },
+        {
+          "train": "K6534",
+          "departure": "10:48:00",
+          "arrival": "11:10:00",
+          "departureSeconds": 38880,
+          "arrivalSeconds": 40200,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6536",
+          "departure": "11:14:00",
+          "arrival": "11:36:00",
+          "departureSeconds": 40440,
+          "arrivalSeconds": 41760,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6538",
+          "departure": "11:32:00",
+          "arrival": "11:54:00",
+          "departureSeconds": 41520,
+          "arrivalSeconds": 42840,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6540",
+          "departure": "12:00:00",
+          "arrival": "12:22:00",
+          "departureSeconds": 43200,
+          "arrivalSeconds": 44520,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6542",
+          "departure": "12:20:00",
+          "arrival": "12:42:00",
+          "departureSeconds": 44400,
+          "arrivalSeconds": 45720,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6544",
+          "departure": "12:45:00",
+          "arrival": "13:07:00",
+          "departureSeconds": 45900,
+          "arrivalSeconds": 47220,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6546",
+          "departure": "13:03:00",
+          "arrival": "13:25:00",
+          "departureSeconds": 46980,
+          "arrivalSeconds": 48300,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6548",
+          "departure": "13:33:00",
+          "arrival": "13:55:00",
+          "departureSeconds": 48780,
+          "arrivalSeconds": 50100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6550",
+          "departure": "13:44:00",
+          "arrival": "14:06:00",
+          "departureSeconds": 49440,
+          "arrivalSeconds": 50760,
+          "destination": "청량리"
+        },
+        {
+          "train": "K6552",
+          "departure": "14:16:00",
+          "arrival": "14:38:00",
+          "departureSeconds": 51360,
+          "arrivalSeconds": 52680,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6554",
+          "departure": "14:31:00",
+          "arrival": "14:53:00",
+          "departureSeconds": 52260,
+          "arrivalSeconds": 53580,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6556",
+          "departure": "15:02:00",
+          "arrival": "15:24:00",
+          "departureSeconds": 54120,
+          "arrivalSeconds": 55440,
+          "destination": "청량리"
+        },
+        {
+          "train": "K6558",
+          "departure": "15:19:00",
+          "arrival": "15:41:00",
+          "departureSeconds": 55140,
+          "arrivalSeconds": 56460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6560",
+          "departure": "15:49:00",
+          "arrival": "16:11:00",
+          "departureSeconds": 56940,
+          "arrivalSeconds": 58260,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6562",
+          "departure": "16:01:00",
+          "arrival": "16:23:00",
+          "departureSeconds": 57660,
+          "arrivalSeconds": 58980,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6564",
+          "departure": "16:37:00",
+          "arrival": "16:59:00",
+          "departureSeconds": 59820,
+          "arrivalSeconds": 61140,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6566",
+          "departure": "16:53:00",
+          "arrival": "17:15:00",
+          "departureSeconds": 60780,
+          "arrivalSeconds": 62100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6568",
+          "departure": "17:16:00",
+          "arrival": "17:38:00",
+          "departureSeconds": 62160,
+          "arrivalSeconds": 63480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6570",
+          "departure": "17:30:00",
+          "arrival": "17:52:00",
+          "departureSeconds": 63000,
+          "arrivalSeconds": 64320,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6572",
+          "departure": "18:06:00",
+          "arrival": "18:28:00",
+          "departureSeconds": 65160,
+          "arrivalSeconds": 66480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6574",
+          "departure": "18:20:00",
+          "arrival": "18:42:00",
+          "departureSeconds": 66000,
+          "arrivalSeconds": 67320,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6576",
+          "departure": "18:34:00",
+          "arrival": "18:56:00",
+          "departureSeconds": 66840,
+          "arrivalSeconds": 68160,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6578",
+          "departure": "18:48:00",
+          "arrival": "19:10:00",
+          "departureSeconds": 67680,
+          "arrivalSeconds": 69000,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6580",
+          "departure": "19:03:00",
+          "arrival": "19:25:00",
+          "departureSeconds": 68580,
+          "arrivalSeconds": 69900,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6582",
+          "departure": "19:20:00",
+          "arrival": "19:42:00",
+          "departureSeconds": 69600,
+          "arrivalSeconds": 70920,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6584",
+          "departure": "19:36:00",
+          "arrival": "19:58:00",
+          "departureSeconds": 70560,
+          "arrivalSeconds": 71880,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6586",
+          "departure": "20:02:00",
+          "arrival": "20:24:00",
+          "departureSeconds": 72120,
+          "arrivalSeconds": 73440,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6588",
+          "departure": "20:19:00",
+          "arrival": "20:41:00",
+          "departureSeconds": 73140,
+          "arrivalSeconds": 74460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6590",
+          "departure": "20:52:00",
+          "arrival": "21:14:00",
+          "departureSeconds": 75120,
+          "arrivalSeconds": 76440,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6592",
+          "departure": "21:15:00",
+          "arrival": "21:37:00",
+          "departureSeconds": 76500,
+          "arrivalSeconds": 77820,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6594",
+          "departure": "21:33:00",
+          "arrival": "21:55:00",
+          "departureSeconds": 77580,
+          "arrivalSeconds": 78900,
+          "destination": "죽전"
+        },
+        {
+          "train": "K6596",
+          "departure": "21:46:00",
+          "arrival": "22:08:00",
+          "departureSeconds": 78360,
+          "arrivalSeconds": 79680,
+          "destination": "죽전"
+        },
+        {
+          "train": "K6598",
+          "departure": "22:00:00",
+          "arrival": "22:22:00",
+          "departureSeconds": 79200,
+          "arrivalSeconds": 80520,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6600",
+          "departure": "22:21:00",
+          "arrival": "22:43:00",
+          "departureSeconds": 80460,
+          "arrivalSeconds": 81780,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6602",
+          "departure": "22:53:00",
+          "arrival": "23:15:00",
+          "departureSeconds": 82380,
+          "arrivalSeconds": 83700,
+          "destination": "죽전"
+        },
+        {
+          "train": "K6604",
+          "departure": "23:20:00",
+          "arrival": "23:42:00",
+          "departureSeconds": 84000,
+          "arrivalSeconds": 85320,
+          "destination": "죽전"
+        }
+      ],
+      "holiday": [
+        {
+          "train": "K6502",
+          "departure": "05:56:30",
+          "arrival": "06:18:30",
+          "departureSeconds": 21390,
+          "arrivalSeconds": 22710,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6504",
+          "departure": "06:19:00",
+          "arrival": "06:41:00",
+          "departureSeconds": 22740,
+          "arrivalSeconds": 24060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6506",
+          "departure": "06:53:00",
+          "arrival": "07:15:00",
+          "departureSeconds": 24780,
+          "arrivalSeconds": 26100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6508",
+          "departure": "07:18:00",
+          "arrival": "07:40:00",
+          "departureSeconds": 26280,
+          "arrivalSeconds": 27600,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6510",
+          "departure": "07:49:00",
+          "arrival": "08:11:00",
+          "departureSeconds": 28140,
+          "arrivalSeconds": 29460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6512",
+          "departure": "08:23:00",
+          "arrival": "08:45:00",
+          "departureSeconds": 30180,
+          "arrivalSeconds": 31500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6514",
+          "departure": "08:50:00",
+          "arrival": "09:12:00",
+          "departureSeconds": 31800,
+          "arrivalSeconds": 33120,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6516",
+          "departure": "09:23:00",
+          "arrival": "09:45:00",
+          "departureSeconds": 33780,
+          "arrivalSeconds": 35100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6518",
+          "departure": "09:52:00",
+          "arrival": "10:14:00",
+          "departureSeconds": 35520,
+          "arrivalSeconds": 36840,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6520",
+          "departure": "10:19:00",
+          "arrival": "10:41:00",
+          "departureSeconds": 37140,
+          "arrivalSeconds": 38460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6522",
+          "departure": "10:53:00",
+          "arrival": "11:15:00",
+          "departureSeconds": 39180,
+          "arrivalSeconds": 40500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6524",
+          "departure": "11:18:00",
+          "arrival": "11:40:00",
+          "departureSeconds": 40680,
+          "arrivalSeconds": 42000,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6526",
+          "departure": "11:50:30",
+          "arrival": "12:12:30",
+          "departureSeconds": 42630,
+          "arrivalSeconds": 43950,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6528",
+          "departure": "12:23:00",
+          "arrival": "12:45:00",
+          "departureSeconds": 44580,
+          "arrivalSeconds": 45900,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6530",
+          "departure": "12:49:00",
+          "arrival": "13:11:00",
+          "departureSeconds": 46140,
+          "arrivalSeconds": 47460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6532",
+          "departure": "13:22:30",
+          "arrival": "13:44:30",
+          "departureSeconds": 48150,
+          "arrivalSeconds": 49470,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6534",
+          "departure": "13:49:00",
+          "arrival": "14:11:00",
+          "departureSeconds": 49740,
+          "arrivalSeconds": 51060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6536",
+          "departure": "14:19:00",
+          "arrival": "14:41:00",
+          "departureSeconds": 51540,
+          "arrivalSeconds": 52860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6538",
+          "departure": "14:53:00",
+          "arrival": "15:15:00",
+          "departureSeconds": 53580,
+          "arrivalSeconds": 54900,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6540",
+          "departure": "15:19:00",
+          "arrival": "15:41:00",
+          "departureSeconds": 55140,
+          "arrivalSeconds": 56460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6542",
+          "departure": "15:53:00",
+          "arrival": "16:15:00",
+          "departureSeconds": 57180,
+          "arrivalSeconds": 58500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6544",
+          "departure": "16:24:00",
+          "arrival": "16:46:00",
+          "departureSeconds": 59040,
+          "arrivalSeconds": 60360,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6546",
+          "departure": "16:50:30",
+          "arrival": "17:12:30",
+          "departureSeconds": 60630,
+          "arrivalSeconds": 61950,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6548",
+          "departure": "17:16:00",
+          "arrival": "17:38:00",
+          "departureSeconds": 62160,
+          "arrivalSeconds": 63480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6550",
+          "departure": "17:50:00",
+          "arrival": "18:12:00",
+          "departureSeconds": 64200,
+          "arrivalSeconds": 65520,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6552",
+          "departure": "18:16:00",
+          "arrival": "18:38:00",
+          "departureSeconds": 65760,
+          "arrivalSeconds": 67080,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6554",
+          "departure": "18:46:00",
+          "arrival": "19:08:00",
+          "departureSeconds": 67560,
+          "arrivalSeconds": 68880,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6556",
+          "departure": "19:19:00",
+          "arrival": "19:41:00",
+          "departureSeconds": 69540,
+          "arrivalSeconds": 70860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6558",
+          "departure": "19:46:00",
+          "arrival": "20:08:00",
+          "departureSeconds": 71160,
+          "arrivalSeconds": 72480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6560",
+          "departure": "20:14:00",
+          "arrival": "20:36:00",
+          "departureSeconds": 72840,
+          "arrivalSeconds": 74160,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6562",
+          "departure": "20:49:00",
+          "arrival": "21:11:00",
+          "departureSeconds": 74940,
+          "arrivalSeconds": 76260,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6564",
+          "departure": "21:24:00",
+          "arrival": "21:46:00",
+          "departureSeconds": 77040,
+          "arrivalSeconds": 78360,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6566",
+          "departure": "22:09:00",
+          "arrival": "22:31:00",
+          "departureSeconds": 79740,
+          "arrivalSeconds": 81060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6568",
+          "departure": "22:39:00",
+          "arrival": "23:01:00",
+          "departureSeconds": 81540,
+          "arrivalSeconds": 82860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6570",
+          "departure": "23:14:00",
+          "arrival": "23:36:00",
+          "departureSeconds": 83640,
+          "arrivalSeconds": 84960,
+          "destination": "죽전"
+        }
+      ],
+      "saturday": [
+        {
+          "train": "K6502",
+          "departure": "05:56:30",
+          "arrival": "06:18:30",
+          "departureSeconds": 21390,
+          "arrivalSeconds": 22710,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6504",
+          "departure": "06:19:00",
+          "arrival": "06:41:00",
+          "departureSeconds": 22740,
+          "arrivalSeconds": 24060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6506",
+          "departure": "06:53:00",
+          "arrival": "07:15:00",
+          "departureSeconds": 24780,
+          "arrivalSeconds": 26100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6508",
+          "departure": "07:18:00",
+          "arrival": "07:40:00",
+          "departureSeconds": 26280,
+          "arrivalSeconds": 27600,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6510",
+          "departure": "07:49:00",
+          "arrival": "08:11:00",
+          "departureSeconds": 28140,
+          "arrivalSeconds": 29460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6512",
+          "departure": "08:23:00",
+          "arrival": "08:45:00",
+          "departureSeconds": 30180,
+          "arrivalSeconds": 31500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6514",
+          "departure": "08:50:00",
+          "arrival": "09:12:00",
+          "departureSeconds": 31800,
+          "arrivalSeconds": 33120,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6516",
+          "departure": "09:23:00",
+          "arrival": "09:45:00",
+          "departureSeconds": 33780,
+          "arrivalSeconds": 35100,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6518",
+          "departure": "09:52:00",
+          "arrival": "10:14:00",
+          "departureSeconds": 35520,
+          "arrivalSeconds": 36840,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6520",
+          "departure": "10:19:00",
+          "arrival": "10:41:00",
+          "departureSeconds": 37140,
+          "arrivalSeconds": 38460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6522",
+          "departure": "10:53:00",
+          "arrival": "11:15:00",
+          "departureSeconds": 39180,
+          "arrivalSeconds": 40500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6524",
+          "departure": "11:18:00",
+          "arrival": "11:40:00",
+          "departureSeconds": 40680,
+          "arrivalSeconds": 42000,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6526",
+          "departure": "11:50:30",
+          "arrival": "12:12:30",
+          "departureSeconds": 42630,
+          "arrivalSeconds": 43950,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6528",
+          "departure": "12:23:00",
+          "arrival": "12:45:00",
+          "departureSeconds": 44580,
+          "arrivalSeconds": 45900,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6530",
+          "departure": "12:49:00",
+          "arrival": "13:11:00",
+          "departureSeconds": 46140,
+          "arrivalSeconds": 47460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6532",
+          "departure": "13:22:30",
+          "arrival": "13:44:30",
+          "departureSeconds": 48150,
+          "arrivalSeconds": 49470,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6534",
+          "departure": "13:49:00",
+          "arrival": "14:11:00",
+          "departureSeconds": 49740,
+          "arrivalSeconds": 51060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6536",
+          "departure": "14:19:00",
+          "arrival": "14:41:00",
+          "departureSeconds": 51540,
+          "arrivalSeconds": 52860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6538",
+          "departure": "14:53:00",
+          "arrival": "15:15:00",
+          "departureSeconds": 53580,
+          "arrivalSeconds": 54900,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6540",
+          "departure": "15:19:00",
+          "arrival": "15:41:00",
+          "departureSeconds": 55140,
+          "arrivalSeconds": 56460,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6542",
+          "departure": "15:53:00",
+          "arrival": "16:15:00",
+          "departureSeconds": 57180,
+          "arrivalSeconds": 58500,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6544",
+          "departure": "16:24:00",
+          "arrival": "16:46:00",
+          "departureSeconds": 59040,
+          "arrivalSeconds": 60360,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6546",
+          "departure": "16:50:30",
+          "arrival": "17:12:30",
+          "departureSeconds": 60630,
+          "arrivalSeconds": 61950,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6548",
+          "departure": "17:16:00",
+          "arrival": "17:38:00",
+          "departureSeconds": 62160,
+          "arrivalSeconds": 63480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6550",
+          "departure": "17:50:00",
+          "arrival": "18:12:00",
+          "departureSeconds": 64200,
+          "arrivalSeconds": 65520,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6552",
+          "departure": "18:16:00",
+          "arrival": "18:38:00",
+          "departureSeconds": 65760,
+          "arrivalSeconds": 67080,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6554",
+          "departure": "18:46:00",
+          "arrival": "19:08:00",
+          "departureSeconds": 67560,
+          "arrivalSeconds": 68880,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6556",
+          "departure": "19:19:00",
+          "arrival": "19:41:00",
+          "departureSeconds": 69540,
+          "arrivalSeconds": 70860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6558",
+          "departure": "19:46:00",
+          "arrival": "20:08:00",
+          "departureSeconds": 71160,
+          "arrivalSeconds": 72480,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6560",
+          "departure": "20:14:00",
+          "arrival": "20:36:00",
+          "departureSeconds": 72840,
+          "arrivalSeconds": 74160,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6562",
+          "departure": "20:49:00",
+          "arrival": "21:11:00",
+          "departureSeconds": 74940,
+          "arrivalSeconds": 76260,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6564",
+          "departure": "21:24:00",
+          "arrival": "21:46:00",
+          "departureSeconds": 77040,
+          "arrivalSeconds": 78360,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6566",
+          "departure": "22:09:00",
+          "arrival": "22:31:00",
+          "departureSeconds": 79740,
+          "arrivalSeconds": 81060,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6568",
+          "departure": "22:39:00",
+          "arrival": "23:01:00",
+          "departureSeconds": 81540,
+          "arrivalSeconds": 82860,
+          "destination": "왕십리"
+        },
+        {
+          "train": "K6570",
+          "departure": "23:14:00",
+          "arrival": "23:36:00",
+          "departureSeconds": 83640,
+          "arrivalSeconds": 84960,
+          "destination": "죽전"
+        }
+      ]
+    },
+    "line4": {
+      "name": "4호선",
+      "origin": "한대앞",
+      "destination": "동작",
+      "direction": "금정·서울 방면",
+      "sourceUrl": "https://www.korail.com/file/cubedata/COMMON/jfile/202608/21/202608211a02345bad7920.xlsx",
+      "effectiveFrom": "2026-08-22",
+      "calendar": "weekday/holiday from original KORAIL workbook",
+      "weekday": [
+        {
+          "train": "K4304",
+          "departure": "05:17:30",
+          "arrival": "06:05:00",
+          "departureSeconds": 19050,
+          "arrivalSeconds": 21900,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4502",
+          "departure": "05:32:00",
+          "arrival": "06:19:30",
+          "departureSeconds": 19920,
+          "arrivalSeconds": 22770,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4504",
+          "departure": "05:40:00",
+          "arrival": "06:27:30",
+          "departureSeconds": 20400,
+          "arrivalSeconds": 23250,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4506",
+          "departure": "05:51:00",
+          "arrival": "06:39:00",
+          "departureSeconds": 21060,
+          "arrivalSeconds": 23940,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4508",
+          "departure": "05:58:00",
+          "arrival": "06:45:30",
+          "departureSeconds": 21480,
+          "arrivalSeconds": 24330,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4510",
+          "departure": "06:07:00",
+          "arrival": "06:54:30",
+          "departureSeconds": 22020,
+          "arrivalSeconds": 24870,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4512",
+          "departure": "06:12:00",
+          "arrival": "06:59:30",
+          "departureSeconds": 22320,
+          "arrivalSeconds": 25170,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4514",
+          "departure": "06:21:00",
+          "arrival": "07:08:30",
+          "departureSeconds": 22860,
+          "arrivalSeconds": 25710,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4516",
+          "departure": "06:29:00",
+          "arrival": "07:16:30",
+          "departureSeconds": 23340,
+          "arrivalSeconds": 26190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4518",
+          "departure": "06:35:00",
+          "arrival": "07:22:30",
+          "departureSeconds": 23700,
+          "arrivalSeconds": 26550,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4306",
+          "departure": "06:41:30",
+          "arrival": "07:29:00",
+          "departureSeconds": 24090,
+          "arrivalSeconds": 26940,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4402",
+          "departure": "06:51:30",
+          "arrival": "07:36:00",
+          "departureSeconds": 24690,
+          "arrivalSeconds": 27360,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4520",
+          "departure": "06:55:30",
+          "arrival": "07:43:00",
+          "departureSeconds": 24930,
+          "arrivalSeconds": 27780,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4308",
+          "departure": "06:59:30",
+          "arrival": "07:49:00",
+          "departureSeconds": 25170,
+          "arrivalSeconds": 28140,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4522",
+          "departure": "07:07:00",
+          "arrival": "07:54:30",
+          "departureSeconds": 25620,
+          "arrivalSeconds": 28470,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4524",
+          "departure": "07:11:00",
+          "arrival": "07:58:30",
+          "departureSeconds": 25860,
+          "arrivalSeconds": 28710,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4526",
+          "departure": "07:17:00",
+          "arrival": "08:05:00",
+          "departureSeconds": 26220,
+          "arrivalSeconds": 29100,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4528",
+          "departure": "07:25:00",
+          "arrival": "08:12:30",
+          "departureSeconds": 26700,
+          "arrivalSeconds": 29550,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4530",
+          "departure": "07:31:00",
+          "arrival": "08:19:00",
+          "departureSeconds": 27060,
+          "arrivalSeconds": 29940,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4404",
+          "departure": "07:37:30",
+          "arrival": "08:22:00",
+          "departureSeconds": 27450,
+          "arrivalSeconds": 30120,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4310",
+          "departure": "07:42:00",
+          "arrival": "08:29:30",
+          "departureSeconds": 27720,
+          "arrivalSeconds": 30570,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4532",
+          "departure": "07:45:30",
+          "arrival": "08:33:00",
+          "departureSeconds": 27930,
+          "arrivalSeconds": 30780,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4406",
+          "departure": "07:54:30",
+          "arrival": "08:39:00",
+          "departureSeconds": 28470,
+          "arrivalSeconds": 31140,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4534",
+          "departure": "07:58:30",
+          "arrival": "08:46:00",
+          "departureSeconds": 28710,
+          "arrivalSeconds": 31560,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4536",
+          "departure": "08:05:30",
+          "arrival": "08:53:00",
+          "departureSeconds": 29130,
+          "arrivalSeconds": 31980,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4538",
+          "departure": "08:11:30",
+          "arrival": "08:59:00",
+          "departureSeconds": 29490,
+          "arrivalSeconds": 32340,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4408",
+          "departure": "08:20:30",
+          "arrival": "09:05:00",
+          "departureSeconds": 30030,
+          "arrivalSeconds": 32700,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4540",
+          "departure": "08:24:00",
+          "arrival": "09:11:30",
+          "departureSeconds": 30240,
+          "arrivalSeconds": 33090,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4542",
+          "departure": "08:30:30",
+          "arrival": "09:18:00",
+          "departureSeconds": 30630,
+          "arrivalSeconds": 33480,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4312",
+          "departure": "08:38:00",
+          "arrival": "09:25:30",
+          "departureSeconds": 31080,
+          "arrivalSeconds": 33930,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4544",
+          "departure": "08:45:00",
+          "arrival": "09:32:30",
+          "departureSeconds": 31500,
+          "arrivalSeconds": 34350,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4546",
+          "departure": "08:52:00",
+          "arrival": "09:39:30",
+          "departureSeconds": 31920,
+          "arrivalSeconds": 34770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4314",
+          "departure": "08:59:30",
+          "arrival": "09:47:00",
+          "departureSeconds": 32370,
+          "arrivalSeconds": 35220,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4548",
+          "departure": "09:08:00",
+          "arrival": "09:55:30",
+          "departureSeconds": 32880,
+          "arrivalSeconds": 35730,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4550",
+          "departure": "09:13:00",
+          "arrival": "10:00:30",
+          "departureSeconds": 33180,
+          "arrivalSeconds": 36030,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4552",
+          "departure": "09:22:00",
+          "arrival": "10:09:30",
+          "departureSeconds": 33720,
+          "arrivalSeconds": 36570,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4554",
+          "departure": "09:31:00",
+          "arrival": "10:18:30",
+          "departureSeconds": 34260,
+          "arrivalSeconds": 37110,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4556",
+          "departure": "09:41:00",
+          "arrival": "10:28:30",
+          "departureSeconds": 34860,
+          "arrivalSeconds": 37710,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4558",
+          "departure": "09:51:00",
+          "arrival": "10:38:30",
+          "departureSeconds": 35460,
+          "arrivalSeconds": 38310,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4560",
+          "departure": "10:01:00",
+          "arrival": "10:48:30",
+          "departureSeconds": 36060,
+          "arrivalSeconds": 38910,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4562",
+          "departure": "10:10:00",
+          "arrival": "10:57:30",
+          "departureSeconds": 36600,
+          "arrivalSeconds": 39450,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4564",
+          "departure": "10:22:00",
+          "arrival": "11:09:30",
+          "departureSeconds": 37320,
+          "arrivalSeconds": 40170,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4566",
+          "departure": "10:34:00",
+          "arrival": "11:21:30",
+          "departureSeconds": 38040,
+          "arrivalSeconds": 40890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4568",
+          "departure": "10:44:00",
+          "arrival": "11:31:30",
+          "departureSeconds": 38640,
+          "arrivalSeconds": 41490,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4570",
+          "departure": "10:55:00",
+          "arrival": "11:42:30",
+          "departureSeconds": 39300,
+          "arrivalSeconds": 42150,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4572",
+          "departure": "11:08:00",
+          "arrival": "11:55:30",
+          "departureSeconds": 40080,
+          "arrivalSeconds": 42930,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4574",
+          "departure": "11:18:00",
+          "arrival": "12:05:30",
+          "departureSeconds": 40680,
+          "arrivalSeconds": 43530,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4576",
+          "departure": "11:28:00",
+          "arrival": "12:15:30",
+          "departureSeconds": 41280,
+          "arrivalSeconds": 44130,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4578",
+          "departure": "11:36:00",
+          "arrival": "12:23:30",
+          "departureSeconds": 41760,
+          "arrivalSeconds": 44610,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4316",
+          "departure": "11:42:30",
+          "arrival": "12:30:00",
+          "departureSeconds": 42150,
+          "arrivalSeconds": 45000,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4580",
+          "departure": "11:53:00",
+          "arrival": "12:41:00",
+          "departureSeconds": 42780,
+          "arrivalSeconds": 45660,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4582",
+          "departure": "12:04:00",
+          "arrival": "12:51:30",
+          "departureSeconds": 43440,
+          "arrivalSeconds": 46290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4584",
+          "departure": "12:14:00",
+          "arrival": "13:01:30",
+          "departureSeconds": 44040,
+          "arrivalSeconds": 46890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4586",
+          "departure": "12:26:00",
+          "arrival": "13:13:30",
+          "departureSeconds": 44760,
+          "arrivalSeconds": 47610,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4588",
+          "departure": "12:38:00",
+          "arrival": "13:25:30",
+          "departureSeconds": 45480,
+          "arrivalSeconds": 48330,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4590",
+          "departure": "12:50:00",
+          "arrival": "13:37:30",
+          "departureSeconds": 46200,
+          "arrivalSeconds": 49050,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4592",
+          "departure": "13:00:00",
+          "arrival": "13:47:30",
+          "departureSeconds": 46800,
+          "arrivalSeconds": 49650,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4594",
+          "departure": "13:11:00",
+          "arrival": "13:58:30",
+          "departureSeconds": 47460,
+          "arrivalSeconds": 50310,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4596",
+          "departure": "13:24:00",
+          "arrival": "14:11:30",
+          "departureSeconds": 48240,
+          "arrivalSeconds": 51090,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4598",
+          "departure": "13:38:00",
+          "arrival": "14:25:30",
+          "departureSeconds": 49080,
+          "arrivalSeconds": 51930,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4600",
+          "departure": "13:52:00",
+          "arrival": "14:39:30",
+          "departureSeconds": 49920,
+          "arrivalSeconds": 52770,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4602",
+          "departure": "13:59:00",
+          "arrival": "14:46:30",
+          "departureSeconds": 50340,
+          "arrivalSeconds": 53190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4604",
+          "departure": "14:12:00",
+          "arrival": "14:59:30",
+          "departureSeconds": 51120,
+          "arrivalSeconds": 53970,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4606",
+          "departure": "14:24:00",
+          "arrival": "15:11:30",
+          "departureSeconds": 51840,
+          "arrivalSeconds": 54690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4608",
+          "departure": "14:36:00",
+          "arrival": "15:23:30",
+          "departureSeconds": 52560,
+          "arrivalSeconds": 55410,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4610",
+          "departure": "14:42:00",
+          "arrival": "15:29:30",
+          "departureSeconds": 52920,
+          "arrivalSeconds": 55770,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4612",
+          "departure": "14:52:00",
+          "arrival": "15:39:30",
+          "departureSeconds": 53520,
+          "arrivalSeconds": 56370,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4614",
+          "departure": "14:57:30",
+          "arrival": "15:45:00",
+          "departureSeconds": 53850,
+          "arrivalSeconds": 56700,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4318",
+          "departure": "15:07:00",
+          "arrival": "15:54:30",
+          "departureSeconds": 54420,
+          "arrivalSeconds": 57270,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4616",
+          "departure": "15:15:30",
+          "arrival": "16:03:00",
+          "departureSeconds": 54930,
+          "arrivalSeconds": 57780,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4618",
+          "departure": "15:27:00",
+          "arrival": "16:14:30",
+          "departureSeconds": 55620,
+          "arrivalSeconds": 58470,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4620",
+          "departure": "15:38:00",
+          "arrival": "16:25:30",
+          "departureSeconds": 56280,
+          "arrivalSeconds": 59130,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4320",
+          "departure": "15:44:00",
+          "arrival": "16:31:30",
+          "departureSeconds": 56640,
+          "arrivalSeconds": 59490,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4622",
+          "departure": "15:56:00",
+          "arrival": "16:43:30",
+          "departureSeconds": 57360,
+          "arrivalSeconds": 60210,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4624",
+          "departure": "16:07:00",
+          "arrival": "16:54:30",
+          "departureSeconds": 58020,
+          "arrivalSeconds": 60870,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4322",
+          "departure": "16:18:00",
+          "arrival": "17:05:30",
+          "departureSeconds": 58680,
+          "arrivalSeconds": 61530,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4626",
+          "departure": "16:23:00",
+          "arrival": "17:10:30",
+          "departureSeconds": 58980,
+          "arrivalSeconds": 61830,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4628",
+          "departure": "16:33:00",
+          "arrival": "17:20:30",
+          "departureSeconds": 59580,
+          "arrivalSeconds": 62430,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4324",
+          "departure": "16:43:30",
+          "arrival": "17:31:00",
+          "departureSeconds": 60210,
+          "arrivalSeconds": 63060,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4630",
+          "departure": "16:48:00",
+          "arrival": "17:35:30",
+          "departureSeconds": 60480,
+          "arrivalSeconds": 63330,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4632",
+          "departure": "16:57:00",
+          "arrival": "17:44:30",
+          "departureSeconds": 61020,
+          "arrivalSeconds": 63870,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4634",
+          "departure": "17:04:30",
+          "arrival": "17:52:00",
+          "departureSeconds": 61470,
+          "arrivalSeconds": 64320,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4636",
+          "departure": "17:12:00",
+          "arrival": "17:59:30",
+          "departureSeconds": 61920,
+          "arrivalSeconds": 64770,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4638",
+          "departure": "17:19:30",
+          "arrival": "18:07:00",
+          "departureSeconds": 62370,
+          "arrivalSeconds": 65220,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4640",
+          "departure": "17:27:00",
+          "arrival": "18:14:30",
+          "departureSeconds": 62820,
+          "arrivalSeconds": 65670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4642",
+          "departure": "17:34:00",
+          "arrival": "18:21:30",
+          "departureSeconds": 63240,
+          "arrivalSeconds": 66090,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4644",
+          "departure": "17:40:30",
+          "arrival": "18:28:00",
+          "departureSeconds": 63630,
+          "arrivalSeconds": 66480,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4646",
+          "departure": "17:47:30",
+          "arrival": "18:35:00",
+          "departureSeconds": 64050,
+          "arrivalSeconds": 66900,
+          "destination": "진접"
+        },
+        {
+          "train": "S4648",
+          "departure": "17:55:00",
+          "arrival": "18:42:30",
+          "departureSeconds": 64500,
+          "arrivalSeconds": 67350,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4650",
+          "departure": "18:02:00",
+          "arrival": "18:49:30",
+          "departureSeconds": 64920,
+          "arrivalSeconds": 67770,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4652",
+          "departure": "18:09:30",
+          "arrival": "18:57:00",
+          "departureSeconds": 65370,
+          "arrivalSeconds": 68220,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4654",
+          "departure": "18:16:30",
+          "arrival": "19:04:00",
+          "departureSeconds": 65790,
+          "arrivalSeconds": 68640,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4656",
+          "departure": "18:23:30",
+          "arrival": "19:11:00",
+          "departureSeconds": 66210,
+          "arrivalSeconds": 69060,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4658",
+          "departure": "18:30:00",
+          "arrival": "19:17:30",
+          "departureSeconds": 66600,
+          "arrivalSeconds": 69450,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4660",
+          "departure": "18:37:30",
+          "arrival": "19:25:00",
+          "departureSeconds": 67050,
+          "arrivalSeconds": 69900,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4662",
+          "departure": "18:44:30",
+          "arrival": "19:32:00",
+          "departureSeconds": 67470,
+          "arrivalSeconds": 70320,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4664",
+          "departure": "18:52:00",
+          "arrival": "19:39:30",
+          "departureSeconds": 67920,
+          "arrivalSeconds": 70770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4666",
+          "departure": "19:00:00",
+          "arrival": "19:47:30",
+          "departureSeconds": 68400,
+          "arrivalSeconds": 71250,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4668",
+          "departure": "19:09:00",
+          "arrival": "19:56:30",
+          "departureSeconds": 68940,
+          "arrivalSeconds": 71790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4670",
+          "departure": "19:16:00",
+          "arrival": "20:03:30",
+          "departureSeconds": 69360,
+          "arrivalSeconds": 72210,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4672",
+          "departure": "19:25:00",
+          "arrival": "20:12:30",
+          "departureSeconds": 69900,
+          "arrivalSeconds": 72750,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4674",
+          "departure": "19:32:00",
+          "arrival": "20:19:30",
+          "departureSeconds": 70320,
+          "arrivalSeconds": 73170,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4676",
+          "departure": "19:41:00",
+          "arrival": "20:28:30",
+          "departureSeconds": 70860,
+          "arrivalSeconds": 73710,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4678",
+          "departure": "19:49:30",
+          "arrival": "20:37:00",
+          "departureSeconds": 71370,
+          "arrivalSeconds": 74220,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4326",
+          "departure": "19:57:30",
+          "arrival": "20:45:00",
+          "departureSeconds": 71850,
+          "arrivalSeconds": 74700,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4680",
+          "departure": "20:05:30",
+          "arrival": "20:53:00",
+          "departureSeconds": 72330,
+          "arrivalSeconds": 75180,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4682",
+          "departure": "20:13:00",
+          "arrival": "21:00:30",
+          "departureSeconds": 72780,
+          "arrivalSeconds": 75630,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4328",
+          "departure": "20:23:30",
+          "arrival": "21:11:00",
+          "departureSeconds": 73410,
+          "arrivalSeconds": 76260,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4684",
+          "departure": "20:32:30",
+          "arrival": "21:20:00",
+          "departureSeconds": 73950,
+          "arrivalSeconds": 76800,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4686",
+          "departure": "20:43:00",
+          "arrival": "21:30:30",
+          "departureSeconds": 74580,
+          "arrivalSeconds": 77430,
+          "destination": "진접"
+        },
+        {
+          "train": "K4688",
+          "departure": "20:48:00",
+          "arrival": "21:36:00",
+          "departureSeconds": 74880,
+          "arrivalSeconds": 77760,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4330",
+          "departure": "20:59:30",
+          "arrival": "21:47:00",
+          "departureSeconds": 75570,
+          "arrivalSeconds": 78420,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4690",
+          "departure": "21:09:00",
+          "arrival": "21:56:30",
+          "departureSeconds": 76140,
+          "arrivalSeconds": 78990,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4692",
+          "departure": "21:22:00",
+          "arrival": "22:09:30",
+          "departureSeconds": 76920,
+          "arrivalSeconds": 79770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4332",
+          "departure": "21:37:00",
+          "arrival": "22:24:30",
+          "departureSeconds": 77820,
+          "arrivalSeconds": 80670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4694",
+          "departure": "21:51:00",
+          "arrival": "22:38:30",
+          "departureSeconds": 78660,
+          "arrivalSeconds": 81510,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4334",
+          "departure": "22:05:00",
+          "arrival": "22:52:30",
+          "departureSeconds": 79500,
+          "arrivalSeconds": 82350,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4696",
+          "departure": "22:17:30",
+          "arrival": "23:05:00",
+          "departureSeconds": 80250,
+          "arrivalSeconds": 83100,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4336",
+          "departure": "22:31:00",
+          "arrival": "23:18:30",
+          "departureSeconds": 81060,
+          "arrivalSeconds": 83910,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4698",
+          "departure": "22:45:00",
+          "arrival": "23:32:30",
+          "departureSeconds": 81900,
+          "arrivalSeconds": 84750,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4700",
+          "departure": "23:01:00",
+          "arrival": "23:48:30",
+          "departureSeconds": 82860,
+          "arrivalSeconds": 85710,
+          "destination": "진접"
+        },
+        {
+          "train": "S4702",
+          "departure": "23:16:30",
+          "arrival": "24:04:00",
+          "departureSeconds": 83790,
+          "arrivalSeconds": 86640,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4704",
+          "departure": "23:47:30",
+          "arrival": "24:35:00",
+          "departureSeconds": 85650,
+          "arrivalSeconds": 88500,
+          "destination": "한성대"
+        }
+      ],
+      "holiday": [
+        {
+          "train": "K4304",
+          "departure": "05:30:00",
+          "arrival": "06:17:30",
+          "departureSeconds": 19800,
+          "arrivalSeconds": 22650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4306",
+          "departure": "05:37:00",
+          "arrival": "06:24:30",
+          "departureSeconds": 20220,
+          "arrivalSeconds": 23070,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4502",
+          "departure": "05:49:00",
+          "arrival": "06:36:30",
+          "departureSeconds": 20940,
+          "arrivalSeconds": 23790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4504",
+          "departure": "06:01:00",
+          "arrival": "06:48:30",
+          "departureSeconds": 21660,
+          "arrivalSeconds": 24510,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4506",
+          "departure": "06:13:00",
+          "arrival": "07:00:30",
+          "departureSeconds": 22380,
+          "arrivalSeconds": 25230,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4508",
+          "departure": "06:25:00",
+          "arrival": "07:12:30",
+          "departureSeconds": 23100,
+          "arrivalSeconds": 25950,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4510",
+          "departure": "06:37:00",
+          "arrival": "07:24:30",
+          "departureSeconds": 23820,
+          "arrivalSeconds": 26670,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4512",
+          "departure": "06:49:00",
+          "arrival": "07:36:30",
+          "departureSeconds": 24540,
+          "arrivalSeconds": 27390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4514",
+          "departure": "07:01:00",
+          "arrival": "07:48:30",
+          "departureSeconds": 25260,
+          "arrivalSeconds": 28110,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4516",
+          "departure": "07:13:00",
+          "arrival": "08:00:30",
+          "departureSeconds": 25980,
+          "arrivalSeconds": 28830,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4518",
+          "departure": "07:25:00",
+          "arrival": "08:12:30",
+          "departureSeconds": 26700,
+          "arrivalSeconds": 29550,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4520",
+          "departure": "07:37:00",
+          "arrival": "08:24:30",
+          "departureSeconds": 27420,
+          "arrivalSeconds": 30270,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4522",
+          "departure": "07:43:00",
+          "arrival": "08:30:30",
+          "departureSeconds": 27780,
+          "arrivalSeconds": 30630,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4524",
+          "departure": "07:55:00",
+          "arrival": "08:42:30",
+          "departureSeconds": 28500,
+          "arrivalSeconds": 31350,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4526",
+          "departure": "08:07:00",
+          "arrival": "08:54:30",
+          "departureSeconds": 29220,
+          "arrivalSeconds": 32070,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4528",
+          "departure": "08:19:00",
+          "arrival": "09:06:30",
+          "departureSeconds": 29940,
+          "arrivalSeconds": 32790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4308",
+          "departure": "08:29:00",
+          "arrival": "09:16:30",
+          "departureSeconds": 30540,
+          "arrivalSeconds": 33390,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4530",
+          "departure": "08:34:00",
+          "arrival": "09:21:30",
+          "departureSeconds": 30840,
+          "arrivalSeconds": 33690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4532",
+          "departure": "08:43:00",
+          "arrival": "09:30:30",
+          "departureSeconds": 31380,
+          "arrivalSeconds": 34230,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4534",
+          "departure": "08:54:00",
+          "arrival": "09:41:30",
+          "departureSeconds": 32040,
+          "arrivalSeconds": 34890,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4536",
+          "departure": "09:07:00",
+          "arrival": "09:54:30",
+          "departureSeconds": 32820,
+          "arrivalSeconds": 35670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4538",
+          "departure": "09:19:00",
+          "arrival": "10:06:30",
+          "departureSeconds": 33540,
+          "arrivalSeconds": 36390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4310",
+          "departure": "09:31:00",
+          "arrival": "10:18:30",
+          "departureSeconds": 34260,
+          "arrivalSeconds": 37110,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4540",
+          "departure": "09:43:00",
+          "arrival": "10:30:30",
+          "departureSeconds": 34980,
+          "arrivalSeconds": 37830,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4542",
+          "departure": "09:48:00",
+          "arrival": "10:35:30",
+          "departureSeconds": 35280,
+          "arrivalSeconds": 38130,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4544",
+          "departure": "10:00:00",
+          "arrival": "10:47:30",
+          "departureSeconds": 36000,
+          "arrivalSeconds": 38850,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4546",
+          "departure": "10:12:00",
+          "arrival": "10:59:30",
+          "departureSeconds": 36720,
+          "arrivalSeconds": 39570,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4548",
+          "departure": "10:24:00",
+          "arrival": "11:11:30",
+          "departureSeconds": 37440,
+          "arrivalSeconds": 40290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4550",
+          "departure": "10:33:00",
+          "arrival": "11:20:30",
+          "departureSeconds": 37980,
+          "arrivalSeconds": 40830,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4552",
+          "departure": "10:39:00",
+          "arrival": "11:26:30",
+          "departureSeconds": 38340,
+          "arrivalSeconds": 41190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4554",
+          "departure": "10:49:00",
+          "arrival": "11:36:30",
+          "departureSeconds": 38940,
+          "arrivalSeconds": 41790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4556",
+          "departure": "10:59:00",
+          "arrival": "11:46:30",
+          "departureSeconds": 39540,
+          "arrivalSeconds": 42390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4558",
+          "departure": "11:04:00",
+          "arrival": "11:51:30",
+          "departureSeconds": 39840,
+          "arrivalSeconds": 42690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4560",
+          "departure": "11:14:00",
+          "arrival": "12:01:30",
+          "departureSeconds": 40440,
+          "arrivalSeconds": 43290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4562",
+          "departure": "11:24:00",
+          "arrival": "12:11:30",
+          "departureSeconds": 41040,
+          "arrivalSeconds": 43890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4564",
+          "departure": "11:29:00",
+          "arrival": "12:16:30",
+          "departureSeconds": 41340,
+          "arrivalSeconds": 44190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4566",
+          "departure": "11:39:00",
+          "arrival": "12:26:30",
+          "departureSeconds": 41940,
+          "arrivalSeconds": 44790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4312",
+          "departure": "11:47:30",
+          "arrival": "12:36:30",
+          "departureSeconds": 42450,
+          "arrivalSeconds": 45390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4568",
+          "departure": "11:54:00",
+          "arrival": "12:41:30",
+          "departureSeconds": 42840,
+          "arrivalSeconds": 45690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4314",
+          "departure": "12:02:00",
+          "arrival": "12:49:30",
+          "departureSeconds": 43320,
+          "arrivalSeconds": 46170,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4570",
+          "departure": "12:10:00",
+          "arrival": "12:57:30",
+          "departureSeconds": 43800,
+          "arrivalSeconds": 46650,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4572",
+          "departure": "12:19:00",
+          "arrival": "13:06:30",
+          "departureSeconds": 44340,
+          "arrivalSeconds": 47190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4574",
+          "departure": "12:29:00",
+          "arrival": "13:16:30",
+          "departureSeconds": 44940,
+          "arrivalSeconds": 47790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4576",
+          "departure": "12:39:00",
+          "arrival": "13:26:30",
+          "departureSeconds": 45540,
+          "arrivalSeconds": 48390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4578",
+          "departure": "12:44:00",
+          "arrival": "13:31:30",
+          "departureSeconds": 45840,
+          "arrivalSeconds": 48690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4580",
+          "departure": "12:54:00",
+          "arrival": "13:41:30",
+          "departureSeconds": 46440,
+          "arrivalSeconds": 49290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4316",
+          "departure": "13:02:00",
+          "arrival": "13:49:30",
+          "departureSeconds": 46920,
+          "arrivalSeconds": 49770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4582",
+          "departure": "13:10:00",
+          "arrival": "13:57:30",
+          "departureSeconds": 47400,
+          "arrivalSeconds": 50250,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4584",
+          "departure": "13:18:00",
+          "arrival": "14:05:30",
+          "departureSeconds": 47880,
+          "arrivalSeconds": 50730,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4586",
+          "departure": "13:29:00",
+          "arrival": "14:16:30",
+          "departureSeconds": 48540,
+          "arrivalSeconds": 51390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4588",
+          "departure": "13:34:00",
+          "arrival": "14:21:30",
+          "departureSeconds": 48840,
+          "arrivalSeconds": 51690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4590",
+          "departure": "13:44:00",
+          "arrival": "14:31:30",
+          "departureSeconds": 49440,
+          "arrivalSeconds": 52290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4592",
+          "departure": "13:54:00",
+          "arrival": "14:41:30",
+          "departureSeconds": 50040,
+          "arrivalSeconds": 52890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4594",
+          "departure": "13:59:00",
+          "arrival": "14:46:30",
+          "departureSeconds": 50340,
+          "arrivalSeconds": 53190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4318",
+          "departure": "14:07:00",
+          "arrival": "14:54:30",
+          "departureSeconds": 50820,
+          "arrivalSeconds": 53670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4596",
+          "departure": "14:15:00",
+          "arrival": "15:02:30",
+          "departureSeconds": 51300,
+          "arrivalSeconds": 54150,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4598",
+          "departure": "14:24:00",
+          "arrival": "15:11:30",
+          "departureSeconds": 51840,
+          "arrivalSeconds": 54690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4600",
+          "departure": "14:34:00",
+          "arrival": "15:21:30",
+          "departureSeconds": 52440,
+          "arrivalSeconds": 55290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4602",
+          "departure": "14:44:00",
+          "arrival": "15:31:30",
+          "departureSeconds": 53040,
+          "arrivalSeconds": 55890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4320",
+          "departure": "14:49:00",
+          "arrival": "15:36:30",
+          "departureSeconds": 53340,
+          "arrivalSeconds": 56190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4604",
+          "departure": "14:59:00",
+          "arrival": "15:46:30",
+          "departureSeconds": 53940,
+          "arrivalSeconds": 56790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4606",
+          "departure": "15:07:00",
+          "arrival": "15:54:30",
+          "departureSeconds": 54420,
+          "arrivalSeconds": 57270,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4608",
+          "departure": "15:15:00",
+          "arrival": "16:02:30",
+          "departureSeconds": 54900,
+          "arrivalSeconds": 57750,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4610",
+          "departure": "15:24:00",
+          "arrival": "16:11:30",
+          "departureSeconds": 55440,
+          "arrivalSeconds": 58290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4612",
+          "departure": "15:34:00",
+          "arrival": "16:21:30",
+          "departureSeconds": 56040,
+          "arrivalSeconds": 58890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4614",
+          "departure": "15:39:00",
+          "arrival": "16:26:30",
+          "departureSeconds": 56340,
+          "arrivalSeconds": 59190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4616",
+          "departure": "15:48:00",
+          "arrival": "16:35:30",
+          "departureSeconds": 56880,
+          "arrivalSeconds": 59730,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4618",
+          "departure": "15:57:30",
+          "arrival": "16:45:00",
+          "departureSeconds": 57450,
+          "arrivalSeconds": 60300,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4620",
+          "departure": "16:02:00",
+          "arrival": "16:49:30",
+          "departureSeconds": 57720,
+          "arrivalSeconds": 60570,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4322",
+          "departure": "16:11:00",
+          "arrival": "16:58:30",
+          "departureSeconds": 58260,
+          "arrivalSeconds": 61110,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4622",
+          "departure": "16:20:00",
+          "arrival": "17:07:30",
+          "departureSeconds": 58800,
+          "arrivalSeconds": 61650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4624",
+          "departure": "16:29:00",
+          "arrival": "17:16:30",
+          "departureSeconds": 59340,
+          "arrivalSeconds": 62190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4626",
+          "departure": "16:39:00",
+          "arrival": "17:26:30",
+          "departureSeconds": 59940,
+          "arrivalSeconds": 62790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4324",
+          "departure": "16:44:30",
+          "arrival": "17:32:00",
+          "departureSeconds": 60270,
+          "arrivalSeconds": 63120,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4628",
+          "departure": "16:54:00",
+          "arrival": "17:41:30",
+          "departureSeconds": 60840,
+          "arrivalSeconds": 63690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4326",
+          "departure": "17:04:00",
+          "arrival": "17:51:30",
+          "departureSeconds": 61440,
+          "arrivalSeconds": 64290,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4630",
+          "departure": "17:09:00",
+          "arrival": "17:56:30",
+          "departureSeconds": 61740,
+          "arrivalSeconds": 64590,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4632",
+          "departure": "17:20:00",
+          "arrival": "18:07:30",
+          "departureSeconds": 62400,
+          "arrivalSeconds": 65250,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4634",
+          "departure": "17:31:00",
+          "arrival": "18:18:30",
+          "departureSeconds": 63060,
+          "arrivalSeconds": 65910,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4636",
+          "departure": "17:41:00",
+          "arrival": "18:28:30",
+          "departureSeconds": 63660,
+          "arrivalSeconds": 66510,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4328",
+          "departure": "17:46:00",
+          "arrival": "18:33:30",
+          "departureSeconds": 63960,
+          "arrivalSeconds": 66810,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4638",
+          "departure": "17:56:00",
+          "arrival": "18:43:30",
+          "departureSeconds": 64560,
+          "arrivalSeconds": 67410,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4640",
+          "departure": "18:08:00",
+          "arrival": "18:55:30",
+          "departureSeconds": 65280,
+          "arrivalSeconds": 68130,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4330",
+          "departure": "18:20:00",
+          "arrival": "19:07:30",
+          "departureSeconds": 66000,
+          "arrivalSeconds": 68850,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4642",
+          "departure": "18:26:00",
+          "arrival": "19:13:30",
+          "departureSeconds": 66360,
+          "arrivalSeconds": 69210,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4644",
+          "departure": "18:38:00",
+          "arrival": "19:25:30",
+          "departureSeconds": 67080,
+          "arrivalSeconds": 69930,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4646",
+          "departure": "18:50:00",
+          "arrival": "19:37:30",
+          "departureSeconds": 67800,
+          "arrivalSeconds": 70650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4648",
+          "departure": "19:02:00",
+          "arrival": "19:49:30",
+          "departureSeconds": 68520,
+          "arrivalSeconds": 71370,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4650",
+          "departure": "19:14:00",
+          "arrival": "20:01:30",
+          "departureSeconds": 69240,
+          "arrivalSeconds": 72090,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4652",
+          "departure": "19:26:00",
+          "arrival": "20:13:30",
+          "departureSeconds": 69960,
+          "arrivalSeconds": 72810,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4654",
+          "departure": "19:38:00",
+          "arrival": "20:25:30",
+          "departureSeconds": 70680,
+          "arrivalSeconds": 73530,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4656",
+          "departure": "19:50:00",
+          "arrival": "20:37:30",
+          "departureSeconds": 71400,
+          "arrivalSeconds": 74250,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4658",
+          "departure": "20:01:00",
+          "arrival": "20:48:30",
+          "departureSeconds": 72060,
+          "arrivalSeconds": 74910,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4660",
+          "departure": "20:09:00",
+          "arrival": "20:56:30",
+          "departureSeconds": 72540,
+          "arrivalSeconds": 75390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4662",
+          "departure": "20:20:00",
+          "arrival": "21:07:30",
+          "departureSeconds": 73200,
+          "arrivalSeconds": 76050,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4664",
+          "departure": "20:32:00",
+          "arrival": "21:19:30",
+          "departureSeconds": 73920,
+          "arrivalSeconds": 76770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4666",
+          "departure": "20:44:00",
+          "arrival": "21:31:30",
+          "departureSeconds": 74640,
+          "arrivalSeconds": 77490,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4668",
+          "departure": "20:56:00",
+          "arrival": "21:43:30",
+          "departureSeconds": 75360,
+          "arrivalSeconds": 78210,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4670",
+          "departure": "21:08:00",
+          "arrival": "21:55:30",
+          "departureSeconds": 76080,
+          "arrivalSeconds": 78930,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4672",
+          "departure": "21:20:00",
+          "arrival": "22:07:30",
+          "departureSeconds": 76800,
+          "arrivalSeconds": 79650,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4674",
+          "departure": "21:32:00",
+          "arrival": "22:19:30",
+          "departureSeconds": 77520,
+          "arrivalSeconds": 80370,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4676",
+          "departure": "21:44:00",
+          "arrival": "22:31:30",
+          "departureSeconds": 78240,
+          "arrivalSeconds": 81090,
+          "destination": "진접"
+        },
+        {
+          "train": "S4678",
+          "departure": "22:00:00",
+          "arrival": "22:47:30",
+          "departureSeconds": 79200,
+          "arrivalSeconds": 82050,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4680",
+          "departure": "22:19:00",
+          "arrival": "23:06:30",
+          "departureSeconds": 80340,
+          "arrivalSeconds": 83190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4682",
+          "departure": "22:45:00",
+          "arrival": "23:32:30",
+          "departureSeconds": 81900,
+          "arrivalSeconds": 84750,
+          "destination": "한성대"
+        }
+      ],
+      "saturday": [
+        {
+          "train": "K4304",
+          "departure": "05:30:00",
+          "arrival": "06:17:30",
+          "departureSeconds": 19800,
+          "arrivalSeconds": 22650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4306",
+          "departure": "05:37:00",
+          "arrival": "06:24:30",
+          "departureSeconds": 20220,
+          "arrivalSeconds": 23070,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4502",
+          "departure": "05:49:00",
+          "arrival": "06:36:30",
+          "departureSeconds": 20940,
+          "arrivalSeconds": 23790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4504",
+          "departure": "06:01:00",
+          "arrival": "06:48:30",
+          "departureSeconds": 21660,
+          "arrivalSeconds": 24510,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4506",
+          "departure": "06:13:00",
+          "arrival": "07:00:30",
+          "departureSeconds": 22380,
+          "arrivalSeconds": 25230,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4508",
+          "departure": "06:25:00",
+          "arrival": "07:12:30",
+          "departureSeconds": 23100,
+          "arrivalSeconds": 25950,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4510",
+          "departure": "06:37:00",
+          "arrival": "07:24:30",
+          "departureSeconds": 23820,
+          "arrivalSeconds": 26670,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4512",
+          "departure": "06:49:00",
+          "arrival": "07:36:30",
+          "departureSeconds": 24540,
+          "arrivalSeconds": 27390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4514",
+          "departure": "07:01:00",
+          "arrival": "07:48:30",
+          "departureSeconds": 25260,
+          "arrivalSeconds": 28110,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4516",
+          "departure": "07:13:00",
+          "arrival": "08:00:30",
+          "departureSeconds": 25980,
+          "arrivalSeconds": 28830,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4518",
+          "departure": "07:25:00",
+          "arrival": "08:12:30",
+          "departureSeconds": 26700,
+          "arrivalSeconds": 29550,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4520",
+          "departure": "07:37:00",
+          "arrival": "08:24:30",
+          "departureSeconds": 27420,
+          "arrivalSeconds": 30270,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4522",
+          "departure": "07:43:00",
+          "arrival": "08:30:30",
+          "departureSeconds": 27780,
+          "arrivalSeconds": 30630,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4524",
+          "departure": "07:55:00",
+          "arrival": "08:42:30",
+          "departureSeconds": 28500,
+          "arrivalSeconds": 31350,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4526",
+          "departure": "08:07:00",
+          "arrival": "08:54:30",
+          "departureSeconds": 29220,
+          "arrivalSeconds": 32070,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4528",
+          "departure": "08:19:00",
+          "arrival": "09:06:30",
+          "departureSeconds": 29940,
+          "arrivalSeconds": 32790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4308",
+          "departure": "08:29:00",
+          "arrival": "09:16:30",
+          "departureSeconds": 30540,
+          "arrivalSeconds": 33390,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4530",
+          "departure": "08:34:00",
+          "arrival": "09:21:30",
+          "departureSeconds": 30840,
+          "arrivalSeconds": 33690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4532",
+          "departure": "08:43:00",
+          "arrival": "09:30:30",
+          "departureSeconds": 31380,
+          "arrivalSeconds": 34230,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4534",
+          "departure": "08:54:00",
+          "arrival": "09:41:30",
+          "departureSeconds": 32040,
+          "arrivalSeconds": 34890,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4536",
+          "departure": "09:07:00",
+          "arrival": "09:54:30",
+          "departureSeconds": 32820,
+          "arrivalSeconds": 35670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4538",
+          "departure": "09:19:00",
+          "arrival": "10:06:30",
+          "departureSeconds": 33540,
+          "arrivalSeconds": 36390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4310",
+          "departure": "09:31:00",
+          "arrival": "10:18:30",
+          "departureSeconds": 34260,
+          "arrivalSeconds": 37110,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4540",
+          "departure": "09:43:00",
+          "arrival": "10:30:30",
+          "departureSeconds": 34980,
+          "arrivalSeconds": 37830,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4542",
+          "departure": "09:48:00",
+          "arrival": "10:35:30",
+          "departureSeconds": 35280,
+          "arrivalSeconds": 38130,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4544",
+          "departure": "10:00:00",
+          "arrival": "10:47:30",
+          "departureSeconds": 36000,
+          "arrivalSeconds": 38850,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4546",
+          "departure": "10:12:00",
+          "arrival": "10:59:30",
+          "departureSeconds": 36720,
+          "arrivalSeconds": 39570,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4548",
+          "departure": "10:24:00",
+          "arrival": "11:11:30",
+          "departureSeconds": 37440,
+          "arrivalSeconds": 40290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4550",
+          "departure": "10:33:00",
+          "arrival": "11:20:30",
+          "departureSeconds": 37980,
+          "arrivalSeconds": 40830,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4552",
+          "departure": "10:39:00",
+          "arrival": "11:26:30",
+          "departureSeconds": 38340,
+          "arrivalSeconds": 41190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4554",
+          "departure": "10:49:00",
+          "arrival": "11:36:30",
+          "departureSeconds": 38940,
+          "arrivalSeconds": 41790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4556",
+          "departure": "10:59:00",
+          "arrival": "11:46:30",
+          "departureSeconds": 39540,
+          "arrivalSeconds": 42390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4558",
+          "departure": "11:04:00",
+          "arrival": "11:51:30",
+          "departureSeconds": 39840,
+          "arrivalSeconds": 42690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4560",
+          "departure": "11:14:00",
+          "arrival": "12:01:30",
+          "departureSeconds": 40440,
+          "arrivalSeconds": 43290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4562",
+          "departure": "11:24:00",
+          "arrival": "12:11:30",
+          "departureSeconds": 41040,
+          "arrivalSeconds": 43890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4564",
+          "departure": "11:29:00",
+          "arrival": "12:16:30",
+          "departureSeconds": 41340,
+          "arrivalSeconds": 44190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4566",
+          "departure": "11:39:00",
+          "arrival": "12:26:30",
+          "departureSeconds": 41940,
+          "arrivalSeconds": 44790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4312",
+          "departure": "11:47:30",
+          "arrival": "12:36:30",
+          "departureSeconds": 42450,
+          "arrivalSeconds": 45390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4568",
+          "departure": "11:54:00",
+          "arrival": "12:41:30",
+          "departureSeconds": 42840,
+          "arrivalSeconds": 45690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4314",
+          "departure": "12:02:00",
+          "arrival": "12:49:30",
+          "departureSeconds": 43320,
+          "arrivalSeconds": 46170,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4570",
+          "departure": "12:10:00",
+          "arrival": "12:57:30",
+          "departureSeconds": 43800,
+          "arrivalSeconds": 46650,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4572",
+          "departure": "12:19:00",
+          "arrival": "13:06:30",
+          "departureSeconds": 44340,
+          "arrivalSeconds": 47190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4574",
+          "departure": "12:29:00",
+          "arrival": "13:16:30",
+          "departureSeconds": 44940,
+          "arrivalSeconds": 47790,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4576",
+          "departure": "12:39:00",
+          "arrival": "13:26:30",
+          "departureSeconds": 45540,
+          "arrivalSeconds": 48390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4578",
+          "departure": "12:44:00",
+          "arrival": "13:31:30",
+          "departureSeconds": 45840,
+          "arrivalSeconds": 48690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4580",
+          "departure": "12:54:00",
+          "arrival": "13:41:30",
+          "departureSeconds": 46440,
+          "arrivalSeconds": 49290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4316",
+          "departure": "13:02:00",
+          "arrival": "13:49:30",
+          "departureSeconds": 46920,
+          "arrivalSeconds": 49770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4582",
+          "departure": "13:10:00",
+          "arrival": "13:57:30",
+          "departureSeconds": 47400,
+          "arrivalSeconds": 50250,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4584",
+          "departure": "13:18:00",
+          "arrival": "14:05:30",
+          "departureSeconds": 47880,
+          "arrivalSeconds": 50730,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4586",
+          "departure": "13:29:00",
+          "arrival": "14:16:30",
+          "departureSeconds": 48540,
+          "arrivalSeconds": 51390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4588",
+          "departure": "13:34:00",
+          "arrival": "14:21:30",
+          "departureSeconds": 48840,
+          "arrivalSeconds": 51690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4590",
+          "departure": "13:44:00",
+          "arrival": "14:31:30",
+          "departureSeconds": 49440,
+          "arrivalSeconds": 52290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4592",
+          "departure": "13:54:00",
+          "arrival": "14:41:30",
+          "departureSeconds": 50040,
+          "arrivalSeconds": 52890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4594",
+          "departure": "13:59:00",
+          "arrival": "14:46:30",
+          "departureSeconds": 50340,
+          "arrivalSeconds": 53190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4318",
+          "departure": "14:07:00",
+          "arrival": "14:54:30",
+          "departureSeconds": 50820,
+          "arrivalSeconds": 53670,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4596",
+          "departure": "14:15:00",
+          "arrival": "15:02:30",
+          "departureSeconds": 51300,
+          "arrivalSeconds": 54150,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4598",
+          "departure": "14:24:00",
+          "arrival": "15:11:30",
+          "departureSeconds": 51840,
+          "arrivalSeconds": 54690,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4600",
+          "departure": "14:34:00",
+          "arrival": "15:21:30",
+          "departureSeconds": 52440,
+          "arrivalSeconds": 55290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4602",
+          "departure": "14:44:00",
+          "arrival": "15:31:30",
+          "departureSeconds": 53040,
+          "arrivalSeconds": 55890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4320",
+          "departure": "14:49:00",
+          "arrival": "15:36:30",
+          "departureSeconds": 53340,
+          "arrivalSeconds": 56190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4604",
+          "departure": "14:59:00",
+          "arrival": "15:46:30",
+          "departureSeconds": 53940,
+          "arrivalSeconds": 56790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4606",
+          "departure": "15:07:00",
+          "arrival": "15:54:30",
+          "departureSeconds": 54420,
+          "arrivalSeconds": 57270,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4608",
+          "departure": "15:15:00",
+          "arrival": "16:02:30",
+          "departureSeconds": 54900,
+          "arrivalSeconds": 57750,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4610",
+          "departure": "15:24:00",
+          "arrival": "16:11:30",
+          "departureSeconds": 55440,
+          "arrivalSeconds": 58290,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4612",
+          "departure": "15:34:00",
+          "arrival": "16:21:30",
+          "departureSeconds": 56040,
+          "arrivalSeconds": 58890,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4614",
+          "departure": "15:39:00",
+          "arrival": "16:26:30",
+          "departureSeconds": 56340,
+          "arrivalSeconds": 59190,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4616",
+          "departure": "15:48:00",
+          "arrival": "16:35:30",
+          "departureSeconds": 56880,
+          "arrivalSeconds": 59730,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4618",
+          "departure": "15:57:30",
+          "arrival": "16:45:00",
+          "departureSeconds": 57450,
+          "arrivalSeconds": 60300,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4620",
+          "departure": "16:02:00",
+          "arrival": "16:49:30",
+          "departureSeconds": 57720,
+          "arrivalSeconds": 60570,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4322",
+          "departure": "16:11:00",
+          "arrival": "16:58:30",
+          "departureSeconds": 58260,
+          "arrivalSeconds": 61110,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4622",
+          "departure": "16:20:00",
+          "arrival": "17:07:30",
+          "departureSeconds": 58800,
+          "arrivalSeconds": 61650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4624",
+          "departure": "16:29:00",
+          "arrival": "17:16:30",
+          "departureSeconds": 59340,
+          "arrivalSeconds": 62190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4626",
+          "departure": "16:39:00",
+          "arrival": "17:26:30",
+          "departureSeconds": 59940,
+          "arrivalSeconds": 62790,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4324",
+          "departure": "16:44:30",
+          "arrival": "17:32:00",
+          "departureSeconds": 60270,
+          "arrivalSeconds": 63120,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4628",
+          "departure": "16:54:00",
+          "arrival": "17:41:30",
+          "departureSeconds": 60840,
+          "arrivalSeconds": 63690,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4326",
+          "departure": "17:04:00",
+          "arrival": "17:51:30",
+          "departureSeconds": 61440,
+          "arrivalSeconds": 64290,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4630",
+          "departure": "17:09:00",
+          "arrival": "17:56:30",
+          "departureSeconds": 61740,
+          "arrivalSeconds": 64590,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4632",
+          "departure": "17:20:00",
+          "arrival": "18:07:30",
+          "departureSeconds": 62400,
+          "arrivalSeconds": 65250,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4634",
+          "departure": "17:31:00",
+          "arrival": "18:18:30",
+          "departureSeconds": 63060,
+          "arrivalSeconds": 65910,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4636",
+          "departure": "17:41:00",
+          "arrival": "18:28:30",
+          "departureSeconds": 63660,
+          "arrivalSeconds": 66510,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4328",
+          "departure": "17:46:00",
+          "arrival": "18:33:30",
+          "departureSeconds": 63960,
+          "arrivalSeconds": 66810,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4638",
+          "departure": "17:56:00",
+          "arrival": "18:43:30",
+          "departureSeconds": 64560,
+          "arrivalSeconds": 67410,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4640",
+          "departure": "18:08:00",
+          "arrival": "18:55:30",
+          "departureSeconds": 65280,
+          "arrivalSeconds": 68130,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4330",
+          "departure": "18:20:00",
+          "arrival": "19:07:30",
+          "departureSeconds": 66000,
+          "arrivalSeconds": 68850,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4642",
+          "departure": "18:26:00",
+          "arrival": "19:13:30",
+          "departureSeconds": 66360,
+          "arrivalSeconds": 69210,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4644",
+          "departure": "18:38:00",
+          "arrival": "19:25:30",
+          "departureSeconds": 67080,
+          "arrivalSeconds": 69930,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4646",
+          "departure": "18:50:00",
+          "arrival": "19:37:30",
+          "departureSeconds": 67800,
+          "arrivalSeconds": 70650,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4648",
+          "departure": "19:02:00",
+          "arrival": "19:49:30",
+          "departureSeconds": 68520,
+          "arrivalSeconds": 71370,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4650",
+          "departure": "19:14:00",
+          "arrival": "20:01:30",
+          "departureSeconds": 69240,
+          "arrivalSeconds": 72090,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4652",
+          "departure": "19:26:00",
+          "arrival": "20:13:30",
+          "departureSeconds": 69960,
+          "arrivalSeconds": 72810,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4654",
+          "departure": "19:38:00",
+          "arrival": "20:25:30",
+          "departureSeconds": 70680,
+          "arrivalSeconds": 73530,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4656",
+          "departure": "19:50:00",
+          "arrival": "20:37:30",
+          "departureSeconds": 71400,
+          "arrivalSeconds": 74250,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4658",
+          "departure": "20:01:00",
+          "arrival": "20:48:30",
+          "departureSeconds": 72060,
+          "arrivalSeconds": 74910,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4660",
+          "departure": "20:09:00",
+          "arrival": "20:56:30",
+          "departureSeconds": 72540,
+          "arrivalSeconds": 75390,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4662",
+          "departure": "20:20:00",
+          "arrival": "21:07:30",
+          "departureSeconds": 73200,
+          "arrivalSeconds": 76050,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4664",
+          "departure": "20:32:00",
+          "arrival": "21:19:30",
+          "departureSeconds": 73920,
+          "arrivalSeconds": 76770,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4666",
+          "departure": "20:44:00",
+          "arrival": "21:31:30",
+          "departureSeconds": 74640,
+          "arrivalSeconds": 77490,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4668",
+          "departure": "20:56:00",
+          "arrival": "21:43:30",
+          "departureSeconds": 75360,
+          "arrivalSeconds": 78210,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4670",
+          "departure": "21:08:00",
+          "arrival": "21:55:30",
+          "departureSeconds": 76080,
+          "arrivalSeconds": 78930,
+          "destination": "당고개"
+        },
+        {
+          "train": "K4672",
+          "departure": "21:20:00",
+          "arrival": "22:07:30",
+          "departureSeconds": 76800,
+          "arrivalSeconds": 79650,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4674",
+          "departure": "21:32:00",
+          "arrival": "22:19:30",
+          "departureSeconds": 77520,
+          "arrivalSeconds": 80370,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4676",
+          "departure": "21:44:00",
+          "arrival": "22:31:30",
+          "departureSeconds": 78240,
+          "arrivalSeconds": 81090,
+          "destination": "진접"
+        },
+        {
+          "train": "S4678",
+          "departure": "22:00:00",
+          "arrival": "22:47:30",
+          "departureSeconds": 79200,
+          "arrivalSeconds": 82050,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4680",
+          "departure": "22:19:00",
+          "arrival": "23:06:30",
+          "departureSeconds": 80340,
+          "arrivalSeconds": 83190,
+          "destination": "당고개"
+        },
+        {
+          "train": "S4682",
+          "departure": "22:45:00",
+          "arrival": "23:32:30",
+          "departureSeconds": 81900,
+          "arrivalSeconds": 84750,
+          "destination": "한성대"
+        }
+      ]
+    }
+  }
+}

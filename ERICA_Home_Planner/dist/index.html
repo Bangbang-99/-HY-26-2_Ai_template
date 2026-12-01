@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#254e42">
+  <meta name="description" content="ERICA 셔틀부터 충주행 버스까지. 표준 시간표와 첨부 참고표로 도착 시각을 계산하는 귀가 플래너.">
+  <meta property="og:title" content="집으로 · ERICA 귀가 플래너">
+  <meta property="og:description" content="흩어진 시간표를 하나의 귀가 계획으로. ERICA에서 충주까지 세 가지 경로를 확인하세요.">
+  <meta property="og:url" content="https://erica-homebound-chungju.adaptablepoppy2.chatgpt.site">
+  <title>집으로 · ERICA 귀가 플래너</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">본문으로 이동</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#plan" aria-label="집으로 홈">
+        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 15 16 6l10 9v12h-7v-8h-6v8H6V15Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="25" cy="7" r="4" fill="#c3dc8a"/></svg></span>
+        <span>집으로<span class="brand-dot">.</span><small>ERICA 귀가 플래너</small></span>
+      </a>
+      <nav aria-label="주요 메뉴"><a href="#plan" class="nav-link active" data-view="plan">귀가 계획</a><a href="#timetable" class="nav-link" data-view="timetable">전철 시간표</a><a href="#sources" class="nav-link" data-view="sources">데이터 안내</a></nav>
+      <span class="header-label"><i></i> ERICA → 충주</span>
+    </div>
+  </header>
+  <main id="main">
+    <section id="view-plan" class="view">
+      <div class="hero">
+        <div class="hero-copy"><h1>수업 끝. <span>집으로.</span></h1><p class="hero-description">셔틀부터 충주행 버스까지,<br class="mobile-only"> 흩어진 시간표를 하나의 귀가 계획으로.</p></div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 210" fill="none"><path d="M44 109h108c45 0 35-65 82-65h132" stroke="#c9d4c5" stroke-width="2" stroke-dasharray="5 6"/><path d="M44 109h108c45 0 35 66 82 66h132" stroke="#c9d4c5" stroke-width="2" stroke-dasharray="5 6"/><path d="M44 109h329" stroke="#517a5d" stroke-width="3"/><path d="M150 109c45 0 35-65 82-65h98c30 0 35 65 77 65" stroke="#b2c87c" stroke-width="3"/><path d="M150 109c45 0 35 66 82 66h98c30 0 35-66 77-66" stroke="#9ebbb1" stroke-width="3"/><circle cx="44" cy="109" r="8" fill="#f6f7f0" stroke="#254e42" stroke-width="3"/><circle cx="234" cy="44" r="5" fill="#f6f7f0" stroke="#b2c87c" stroke-width="2"/><circle cx="234" cy="175" r="5" fill="#f6f7f0" stroke="#9ebbb1" stroke-width="2"/><circle cx="273" cy="109" r="5" fill="#f6f7f0" stroke="#517a5d" stroke-width="2"/><rect x="370" y="77" width="108" height="62" rx="15" fill="#254e42"/><path d="m393 101 8-7 8 7v10h-5v-7h-6v7h-5v-10Z" stroke="#e7efda" stroke-width="1.5"/><text x="418" y="108" fill="#f6f7f0" font-family="sans-serif" font-size="13" font-weight="600">HOME</text><text x="18" y="143" fill="#6e7d70" font-family="sans-serif" font-size="12">ERICA</text><text x="220" y="27" fill="#879279" font-family="sans-serif" font-size="11">01</text><text x="260" y="93" fill="#698167" font-family="sans-serif" font-size="11">02</text><text x="220" y="202" fill="#7c9488" font-family="sans-serif" font-size="11">03</text></svg>
+        </div>
+      </div>
+      <div class="departure-page">
+          <form id="plan-form" class="query-card">
+            <h2 class="departure-title">언제 집에 갈까요?</h2>
+            <div class="location-stack"><div><span class="location-dot origin"></span><span><small>출발</small><strong>한양대 ERICA 셔틀콕</strong></span><span class="fixed-tag">고정</span></div><div><span class="location-dot destination"></span><label for="destination"><small>도착</small><select id="destination" name="destination"><option value="all">충주 · 모든 도착지</option><option value="terminal">충주터미널</option><option value="konkuk">충주 건국대 도착지</option></select></label></div></div>
+            <div class="field"><label for="travel-date">귀가 날짜</label><input id="travel-date" name="date" type="date" required></div>
+            <div class="field"><label for="ready-time">셔틀콕에서 출발 가능한 시각</label><div class="departure-controls"><input id="ready-time" name="ready" type="time" value="16:00" required><button id="depart-now" type="button" class="outline-button">지금 출발</button></div><small>수업이 끝난 뒤 셔틀콕까지 이동한 시각을 입력하세요.</small></div>
+            <div class="field"><label for="deadline">도착 희망 시각 <span class="optional">선택</span></label><input id="deadline" name="deadline" type="text" inputmode="numeric" placeholder="HH:MM · 다음 날은 24:30" autocomplete="off"></div>
+            <details class="settings"><summary>운행 기준·환승 여유<span class="chevron">⌄</span></summary><div class="settings-content"><div class="two-fields"><div class="field"><label for="period">셔틀 운행 기간</label><select id="period" name="period"><option value="semester">학기 중</option><option value="session">계절학기</option><option value="vacation">방학 중</option></select></div><div class="field"><label for="day-type">운행일 유형</label><select id="day-type" name="day"><option value="weekday">평일</option><option value="saturday">토요일</option><option value="holiday">일·공휴일</option></select></div></div><div class="buffer-field"><label for="buffer">추가 환승 여유 <small>도보 시간과 별도로 더해요</small></label><div class="number-unit"><input id="buffer" name="buffer" type="number" min="0" max="60" step="1" value="5" required><span>분</span></div></div><p class="field-note">학기·방학과 공휴일은 직접 확인해 선택해 주세요.</p></div></details>
+            <p id="form-error" role="alert" class="form-error" hidden></p>
+            <button class="primary-button" type="submit"><span>귀가 계획 확인하기</span></button>
+            <div class="form-footer">표준 시간표 기준 · 실시간 운행·좌석 미연동</div>
+          </form>
+      </div>
+    </section>
+    <section id="view-results" class="view results-page" hidden>
+      <a id="edit-departure" class="outline-button" href="#plan">출발 조건 수정</a>
+      <div class="results-column" aria-labelledby="results-title">
+          <div class="result-header"><div><h1 id="results-title" tabindex="-1">귀가 경로 비교</h1></div><span id="route-count" class="count-label">3개 경로</span></div>
+          <div class="result-toolbar"><p id="query-summary">시간표를 불러오는 중입니다.</p><button type="button" id="data-status-button" class="text-button">데이터 확인 <span>↗</span></button></div>
+          <div class="information-bar" id="plan-notice"><span data-icon="info"></span><p>확인된 구간은 계산하고, 아직 모르는 시간은 직접 채울 수 있어요.</p></div>
+          <div id="route-results" aria-live="polite"><div class="loading-card">공식 시간표를 불러오고 있어요…</div></div>
+          <div class="comparison-note"><span data-icon="pin"></span><p>경로 1은 <strong>건국대 도착지</strong>, 경로 2·3은 <strong>충주터미널</strong>까지 비교합니다. 전기자전거와 집까지의 이동은 포함하지 않습니다.</p></div>
+      </div>
+      <section class="bus-guide" aria-labelledby="bus-guide-title"><div class="bus-guide-intro"><span class="eyebrow">THE MISSING LINK, FOUND</span><h2 id="bus-guide-title">수원역에서 터미널까지,<br>이 버스로 연결해요.</h2><p>공식 노선 자료로 정류장과 방향을 확인했어요.</p><a href="https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4111000000&cmd=searchMetroCenter" target="_blank" rel="noopener noreferrer" class="text-button">경기버스정보에서 확인 ↗</a></div><div class="bus-guide-content"><div class="bus-stops"><div><span class="stop-pin"></span><small>승차 · 03196</small><strong>수원역6번출구.AK플라자</strong></div><span class="stop-link">7개 구간<span>→</span></span><div><span class="stop-pin end"></span><small>하차 · 02224</small><strong>수원버스터미널</strong></div></div><div id="bus-route-chips" class="bus-route-chips"></div><details id="bus-route-details" class="bus-route-details"></details><p class="muted-small">정류장별 출발 시각과 구간 소요 시간은 미확보입니다. 배차 간격을 실제 대기 시간으로 계산하지 않습니다.</p></div></section>
+    </section>
+    <section id="view-timetable" class="view" hidden>
+      <div class="page-heading"><p class="eyebrow">OFFICIAL STANDARD TIMETABLE</p><h1>전철 시간표</h1><p>한대앞역에서 출발하는 편을, 공식 표준 시간표로 확인하세요.</p></div>
+      <div class="timetable-shell"><div class="timetable-tabs" role="tablist" aria-label="전철 노선"><button type="button" role="tab" aria-selected="true" data-line="suin"><span class="line-mark suin">수인분당</span> 한대앞 → 수원</button><button type="button" role="tab" aria-selected="false" data-line="line4"><span class="line-mark line4">4</span> 한대앞 → 동작</button><button type="button" role="tab" aria-selected="false" data-line="line9"><span class="line-mark line9">9</span> 동작 출발표</button></div><div class="timetable-controls"><div class="field"><label for="table-day">운행일 유형</label><select id="table-day"><option value="weekday">평일</option><option value="saturday">토요일</option><option value="holiday">일·공휴일</option></select></div><div class="field"><label for="table-after">이 시각 이후</label><input id="table-after" type="time" value="16:00"></div><a id="table-source" class="outline-button" target="_blank" rel="noopener noreferrer" href="https://www.korail.com/com/userBoard.do?mode=list&schBcid=ticketTable">공식 원본 ↗</a></div><div class="timetable-meta" id="timetable-meta"></div><div class="table-scroll"><table><thead><tr><th scope="col">출발</th><th scope="col">도착</th><th scope="col">소요</th><th scope="col">열차</th><th scope="col">행선지</th></tr></thead><tbody id="timetable-body"></tbody></table></div><button type="button" id="more-trains" class="more-button">다음 시간표 더 보기 <span>↓</span></button><p id="timetable-footnote" class="table-footnote"></p></div>
+    </section>
+    <section id="view-sources" class="view" hidden>
+      <div class="page-heading"><p class="eyebrow">KNOW WHAT YOU PLAN WITH</p><h1>계획의 근거를 확인하세요.</h1><p>확인한 시간표, 직접 입력한 시간, 아직 필요한 정보를 구분합니다.</p></div>
+      <div class="source-summary"><div><span class="status-dot verified"></span><strong>공식 자료</strong><p>학교 셔틀·코레일 전철·수원 시내버스 노선</p></div><div><span class="status-dot user"></span><strong>사용자 제공</strong><p>예술인·한대앞역 도보 각 3분, 직접 등록한 운행편</p></div><div><span class="status-dot pending"></span><strong>추가 확인</strong><p>첨부 장거리버스 참고표·일부 환승 시간 추정</p></div></div>
+      <div id="source-cards" class="source-cards"></div>
+      <div class="method-card"><div><p class="eyebrow">HOW IT CONNECTS</p><h2>환승은 이렇게 계산합니다.</h2></div><div><p class="formula">앞 교통편 도착 <b>＋</b> 도보·연결 시간 <b>＋</b> 추가 환승 여유 <b>≤</b> 다음 교통편 출발</p><p>연결 가능한 편 중 빠른 도착을 우선합니다. 같은 도착 시각이면 셔틀콕에서 더 늦게 출발하는 편을 선택합니다. 직접 입력한 연결 시간은 추정값으로 표시합니다.</p></div></div>
+      <div class="scope-note"><h2>이 사이트의 범위</h2><p>ERICA에서 충주로 이동하는 참여자의 세 경로를 바탕으로 만든 수업 프로젝트입니다. 기존 지도 앱에 대한 내용은 참여자 한 명의 경험이며, 서비스 전체에 대한 검증 결과가 아닙니다. 전기자전거와 충주 도착 후 집까지의 이동은 제외했습니다.</p><p>도로 상황, 임시 운행, 운휴, 좌석 매진은 반영하지 않습니다. 실제 탑승 전 운영기관·예매처에서 확인해 주세요. 확인하지 않은 시간은 자동으로 만들지 않습니다.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="#plan">집으로.</a><p>캠퍼스에서 집으로 이어지는, 더 편한 시작.</p><span>ERICA → CHUNGJU</span></footer>
+  <dialog id="schedule-dialog" aria-labelledby="dialog-title"><form id="schedule-form"><div class="dialog-header"><div><p class="eyebrow">FILL IN YOUR CONNECTION</p><h2 id="dialog-title">내가 확인한 시간표</h2></div><button id="close-dialog" type="button" class="icon-button" aria-label="닫기">×</button></div><p id="dialog-description" class="dialog-description"></p><div id="connector-fields"></div><div id="connector-reference"></div><div class="field"><label for="coach-trips">충주행 버스 출발·도착 시각</label><textarea id="coach-trips" rows="4" placeholder="출발 HH:MM, 도착 HH:MM&#10;한 줄에 한 편씩 입력하세요."></textarea><small>같은 운행일의 편만 입력하세요. 다음 날 도착은 24:30처럼 표시합니다.</small></div><div class="field"><label for="coach-source">확인한 출처 <span class="optional">선택</span></label><input id="coach-source" type="text" maxlength="180" placeholder="운수사·예매처 이름 또는 URL"></div><button type="button" id="load-coach-reference" class="outline-button" hidden>이 날짜의 서울 참고편 불러오기</button><p id="coach-reference-instructions" class="dialog-storage" hidden></p><div id="booking-links" class="booking-links"></div><p class="dialog-storage">직접 입력한 시각은 선택한 날짜에만 사용하며, 이 브라우저에 저장됩니다.</p><p id="schedule-error" class="form-error" role="alert" hidden></p><div class="dialog-actions"><button id="clear-schedule" type="button" class="text-button danger">이 경로의 입력 지우기</button><button type="submit" class="primary-button">저장하고 계산하기 <span>→</span></button></div></form></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><div class="fatal-error">시간표 계산을 사용하려면 브라우저의 JavaScript를 켜 주세요.</div></noscript>
+</body>
+</html>
