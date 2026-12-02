@@ -32,8 +32,9 @@
 .hero h1 { margin-bottom: 8px; font-size: clamp(1.85rem, 4vw, 3rem); }
 .hero-description { font-size: 0.9375rem; }
 .hero-art { width: 33%; max-width: 330px; margin: 0; }
-.departure-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
-.departure-controls input { min-width: 0; }
+.departure-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.departure-controls select { flex: 1 0 68px; width: auto; }
+.departure-controls select { min-width: 0; min-height: 44px; font-size: 1rem; }
 .departure-controls .outline-button { min-height: 44px; padding-inline: 10px; font-size: 0.875rem; white-space: nowrap; }
 .route-card-bottom p, .field label, .field input, .field select { font-size: 0.875rem; }
 @media (max-width: 720px) {
@@ -98,7 +99,101 @@
             <h2 class="departure-title">언제 집에 갈까요?</h2>
             <div class="location-stack"><div><span class="location-dot origin"></span><span><small>출발</small><strong>한양대 ERICA 셔틀콕</strong></span><span class="fixed-tag">고정</span></div><div><span class="location-dot destination"></span><label for="destination"><small>도착</small><select id="destination" name="destination"><option value="all">충주 · 모든 도착지</option><option value="terminal">충주터미널</option><option value="konkuk">충주 건국대 도착지</option></select></label></div></div>
             <div class="field"><label for="travel-date">귀가 날짜</label><input id="travel-date" name="date" type="date" required></div>
-            <div class="field"><label for="ready-time">셔틀콕에서 출발 가능한 시각</label><div class="departure-controls"><input id="ready-time" name="ready" type="time" value="16:00" required><button id="depart-now" type="button" class="outline-button">지금 출발</button></div><small>수업이 끝난 뒤 셔틀콕까지 이동한 시각을 입력하세요.</small></div>
+            <div class="field">
+              <label id="ready-time-label" for="ready-hour">셔틀콕에서 출발 가능한 시각</label>
+              <div class="departure-controls" role="group" aria-labelledby="ready-time-label">
+                <select id="ready-hour" aria-label="출발 시각의 시" required>
+                  <option value="00">00시</option>
+                  <option value="01">01시</option>
+                  <option value="02">02시</option>
+                  <option value="03">03시</option>
+                  <option value="04">04시</option>
+                  <option value="05">05시</option>
+                  <option value="06">06시</option>
+                  <option value="07">07시</option>
+                  <option value="08">08시</option>
+                  <option value="09">09시</option>
+                  <option value="10">10시</option>
+                  <option value="11">11시</option>
+                  <option value="12">12시</option>
+                  <option value="13">13시</option>
+                  <option value="14">14시</option>
+                  <option value="15">15시</option>
+                  <option value="16" selected>16시</option>
+                  <option value="17">17시</option>
+                  <option value="18">18시</option>
+                  <option value="19">19시</option>
+                  <option value="20">20시</option>
+                  <option value="21">21시</option>
+                  <option value="22">22시</option>
+                  <option value="23">23시</option>
+                </select>
+                <select id="ready-minute" aria-label="출발 시각의 분" required>
+                  <option value="00" selected>00분</option>
+                  <option value="01">01분</option>
+                  <option value="02">02분</option>
+                  <option value="03">03분</option>
+                  <option value="04">04분</option>
+                  <option value="05">05분</option>
+                  <option value="06">06분</option>
+                  <option value="07">07분</option>
+                  <option value="08">08분</option>
+                  <option value="09">09분</option>
+                  <option value="10">10분</option>
+                  <option value="11">11분</option>
+                  <option value="12">12분</option>
+                  <option value="13">13분</option>
+                  <option value="14">14분</option>
+                  <option value="15">15분</option>
+                  <option value="16">16분</option>
+                  <option value="17">17분</option>
+                  <option value="18">18분</option>
+                  <option value="19">19분</option>
+                  <option value="20">20분</option>
+                  <option value="21">21분</option>
+                  <option value="22">22분</option>
+                  <option value="23">23분</option>
+                  <option value="24">24분</option>
+                  <option value="25">25분</option>
+                  <option value="26">26분</option>
+                  <option value="27">27분</option>
+                  <option value="28">28분</option>
+                  <option value="29">29분</option>
+                  <option value="30">30분</option>
+                  <option value="31">31분</option>
+                  <option value="32">32분</option>
+                  <option value="33">33분</option>
+                  <option value="34">34분</option>
+                  <option value="35">35분</option>
+                  <option value="36">36분</option>
+                  <option value="37">37분</option>
+                  <option value="38">38분</option>
+                  <option value="39">39분</option>
+                  <option value="40">40분</option>
+                  <option value="41">41분</option>
+                  <option value="42">42분</option>
+                  <option value="43">43분</option>
+                  <option value="44">44분</option>
+                  <option value="45">45분</option>
+                  <option value="46">46분</option>
+                  <option value="47">47분</option>
+                  <option value="48">48분</option>
+                  <option value="49">49분</option>
+                  <option value="50">50분</option>
+                  <option value="51">51분</option>
+                  <option value="52">52분</option>
+                  <option value="53">53분</option>
+                  <option value="54">54분</option>
+                  <option value="55">55분</option>
+                  <option value="56">56분</option>
+                  <option value="57">57분</option>
+                  <option value="58">58분</option>
+                  <option value="59">59분</option>
+                </select>
+                <button id="depart-now" type="button" class="outline-button">지금 출발</button>
+              </div>
+              <small>셔틀콕에서 출발할 시와 분을 선택하세요.</small>
+            </div>
             <div class="field"><label for="deadline">도착 희망 시각 <span class="optional">선택</span></label><input id="deadline" name="deadline" type="text" inputmode="numeric" placeholder="HH:MM · 다음 날은 24:30" autocomplete="off"></div>
             <details class="settings"><summary>운행 기준·환승 여유<span class="chevron">⌄</span></summary><div class="settings-content"><div class="two-fields"><div class="field"><label for="period">셔틀 운행 기간</label><select id="period" name="period"><option value="semester">학기 중</option><option value="session">계절학기</option><option value="vacation">방학 중</option></select></div><div class="field"><label for="day-type">운행일 유형</label><select id="day-type" name="day"><option value="weekday">평일</option><option value="saturday">토요일</option><option value="holiday">일·공휴일</option></select></div></div><div class="buffer-field"><label for="buffer">추가 환승 여유 <small>도보 시간과 별도로 더해요</small></label><div class="number-unit"><input id="buffer" name="buffer" type="number" min="0" max="60" step="1" value="5" required><span>분</span></div></div><p class="field-note">학기·방학과 공휴일은 직접 확인해 선택해 주세요.</p></div></details>
             <p id="form-error" role="alert" class="form-error" hidden></p>
@@ -1171,11 +1266,12 @@ function humanDate(date){const [y,m,d]=date.split('-').map(Number);return `${y}.
 function minutesLabel(seconds){if(seconds===null||seconds===undefined)return '—';const min=Math.ceil(seconds/60);return min>=60?`${Math.floor(min/60)}시간${min%60?` ${min%60}분`:''}`:`${min}분`;}
 function timeLabel(seconds){return formatTime(seconds,{showSeconds:'auto'});}
 function queryInput(){
-  const date=$('#travel-date').value, ready=$('#ready-time').value, deadline=$('#deadline').value.trim();
+  const date=$('#travel-date').value, deadline=$('#deadline').value.trim();
+  const hour=$('#ready-hour').value, minute=$('#ready-minute').value;
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date))throw new Error('귀가 날짜를 선택해 주세요.');
   if(date<'2026-08-22')throw new Error('등록한 전철 표준 시간표는 2026년 8월 22일부터 적용됩니다. 이후 날짜를 선택해 주세요.');
-  if(!ready)throw new Error('셔틀콕에서 출발 가능한 시각을 입력해 주세요.');
-  const readySeconds=timeToSeconds(ready), buffer=Number($('#buffer').value);
+  if(!hour || !minute)throw new Error('셔틀콕에서 출발 가능한 시각을 입력해 주세요.');
+  const readySeconds=timeToSeconds(`${hour}:${minute}`), buffer=Number($('#buffer').value);
   if(!Number.isInteger(buffer)||buffer<0||buffer>60)throw new Error('추가 환승 여유는 0~60분으로 입력해 주세요.');
   let deadlineSeconds=null;
   if(deadline){try{deadlineSeconds=timeToSeconds(deadline);}catch{throw new Error('도착 희망 시각은 HH:MM 형식으로 입력해 주세요. 다음 날은 24:30처럼 표시합니다.');}if(deadlineSeconds>172800)throw new Error('도착 희망 시각은 48:00 이내로 입력해 주세요.');if(deadlineSeconds<readySeconds)throw new Error('도착 희망 시각이 출발보다 이릅니다. 다음 날이면 24:00 이후 시각을 입력해 주세요.');}
@@ -1371,12 +1467,14 @@ function wireEvents(){
     // Preserve an explicit holiday selection when the date stays the same.
     if ($('#travel-date').value !== date) $('#day-type').value = autoDay(date);
     $('#travel-date').value = date;
-    $('#ready-time').value = time;
+    const [hour, minute] = time.split(':');
+    $('#ready-hour').value = hour;
+    $('#ready-minute').value = minute;
     showResults();
   });
   $('#destination').addEventListener('change',()=>renderPlans());
   $('#travel-date').addEventListener('change',()=>{$('#day-type').value=autoDay($('#travel-date').value);renderPlans();});
-  ['ready-time','deadline','period','day-type','buffer'].forEach(id=>$('#'+id).addEventListener('change',()=>renderPlans()));
+  ['ready-hour','ready-minute','deadline','period','day-type','buffer'].forEach(id=>$('#'+id).addEventListener('change',()=>renderPlans()));
   $('#data-status-button').addEventListener('click',()=>{location.hash='sources';});
   $('#route-results').addEventListener('click',e=>{
     const edit=e.target.closest('[data-edit]');if(edit){if(!$('#form-error').hidden)return;openEditor(edit.dataset.edit);return;}
