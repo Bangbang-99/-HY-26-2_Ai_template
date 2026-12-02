@@ -1,5 +1,3 @@
-// 이 파일은 안 고쳐도 됩니다. 고칠 곳은 functions/_config.js 입니다.
-//
 // 하는 일: _config.js 의 설정으로 지시문을 만들어 Workers AI 에 보내고,
 //          「답」 또는 「되물음」 중 하나를 돌려줍니다.
 //
@@ -25,7 +23,7 @@ ${멈춤.trim()}
 멈추는 지점에 해당하면 추측해서 답하지 말고 status 를 "ask" 로 두고,
 text 에는 되물을 질문을 한 문장만 적습니다.
 답할 수 있으면 status 를 "answer" 로 두고 text 에 한국어 답변을 적습니다.
-text 는 언제나 문자열 하나입니다.`;
+text 는 언제나 문자열 하나입니다. status 와 text 만 담은 JSON 객체로 응답하세요.`;
 
 // 모델이 스키마를 지키게 한다.
 const 스키마 = {
@@ -37,50 +35,37 @@ const 스키마 = {
   required: ["status", "text"],
 };
 
-// 무엇이 오든 사람이 읽을 문자열 하나로 만든다.
-function 글로(x) {
-  if (x === null || x === undefined) return "";
-  if (typeof x === "string") return x;
-  if (typeof x === "number" || typeof x === "boolean") return String(x);
-  if (Array.isArray(x)) return x.map(글로).filter(Boolean).join("\n");
-  if (typeof x === "object") {
-    for (const k of ["text", "response", "output_text", "content", "message"]) {
-      const v = x[k];
-      if (typeof v === "string" && v.trim()) return v;
-      if (v && typeof v === "object") { const t = 글로(v); if (t) return t; }
-    }
-    try { return JSON.stringify(x); } catch { return ""; }
-  }
-  return "";
-}
-
-function 객체로(x) {
-  if (x && typeof x === "object" && !Array.isArray(x)) return x;
-  if (typeof x === "string") {
-    const s = x.indexOf("{"), e = x.lastIndexOf("}");
-    if (s !== -1 && e > s) { try { return JSON.parse(x.slice(s, e + 1)); } catch { return null; } }
-  }
-  return null;
+function 응답읽기(value) {
+  if (typeof value !== "string") return value;
+  const json = value.trim().replace(/^```(?:json)?\s*|\s*```$/gi, "");
+  try { return JSON.parse(json); } catch { return null; }
 }
 
 export async function onRequestPost(context) {
   const { request, env } = context;
-  const 디버그 = new URL(request.url).searchParams.get("debug") === "1";
 
   let 입력 = "";
+  let 계산결과 = null;
   try {
     const body = await request.json();
     입력 = (body && typeof body.입력 === "string") ? body.입력.trim() : "";
+    if (body?.계산결과?.날짜 && body.계산결과.출발가능시각 && Array.isArray(body.계산결과.경로)) {
+      계산결과 = body.계산결과;
+    }
   } catch { 입력 = ""; }
 
   // 모델을 부르기 전에 거르는 1차 멈춤. 한도도 아끼고, 멈춤이 눈에 보입니다.
-  if (입력.length < 5) {
+  if (!입력) {
     return Response.json({ 상태: "물음", 내용: "무엇을 도와드릴지 한 줄만 적어 주세요." });
+  }
+
+  if (!계산결과) {
+    return Response.json({ 상태: "물음", 내용: "플래너에서 귀가 날짜를 선택해 주세요." });
   }
 
   const 메시지 = [
     { role: "system", content: 지시문 },
-    { role: "user", content: 입력 },
+    { role: "user", content: JSON.stringify({ 질문: 입력, 플래너_계산결과: 계산결과 }) },
   ];
 
   let 결과 = null;
@@ -102,15 +87,10 @@ export async function onRequestPost(context) {
     }
   }
 
-  const 원시 = (결과 && 결과.response !== undefined) ? 결과.response : 결과;
-  const 구조 = 객체로(원시);
-  const 본문 = { 상태: "답", 내용: "" };
-
-  if (구조 && typeof 구조.status === "string") {
-    본문.상태 = (구조.status === "ask") ? "물음" : "답";
-    본문.내용 = 글로(구조.text).trim();
+  const 원시 = 결과?.response ?? 결과;
+  const 구조 = 응답읽기(원시);
+  if (!["ask", "answer"].includes(구조?.status) || typeof 구조.text !== "string" || !구조.text.trim()) {
+    return Response.json({ 상태: "오류", 내용: "답변을 확인할 수 없어요. 다시 질문해 주세요." }, { status: 502 });
   }
-  if (!본문.내용) 본문.내용 = 글로(원시).trim() || "답을 만들지 못했습니다.";
-  if (디버그) 본문._원문 = (typeof 원시 === "string" ? 원시 : JSON.stringify(원시)).slice(0, 600);
-  return Response.json(본문);
+  return Response.json({ 상태: 구조.status === "ask" ? "물음" : "답", 내용: 구조.text.trim() });
 }
