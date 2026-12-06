@@ -1516,21 +1516,21 @@ const status = document.getElementById('ai-status');
 const answer = document.getElementById('ai-answer');
 
 function plannerAnswerContext() {
-  if (!renderPlans()) return null;
   const query = state.query;
+  if (!query) return null;
   const routes = state.results.filter(result => query.destination === 'all' || result.info.destination === query.destination);
   return {
     날짜: query.date,
     출발가능시각: timeLabel(query.readySeconds),
     경로: routes.map(result => {
       const coach = result.route.segments.find(segment => segment.id === 'coach');
-      const coachNeedsCheck = Boolean(coach?.referenceBasis)
-        || result.missing.some(segment => segment.segmentId === 'coach');
+      const coachNeedsCheck = result.missing.some(segment => segment.segmentId === 'coach');
       const complete = result.status === 'complete' && !coachNeedsCheck;
       return {
         경로명: result.info.title,
         최종도착지: result.info.endpoint,
         상태: coachNeedsCheck ? '충주행 버스 시간표 확인 필요' : result.status === 'complete' ? '계산 완료' : result.reason || '확인 필요',
+        ...(coach?.referenceBasis && !coachNeedsCheck ? { 버스참고표: coach.referenceBasis } : {}),
         ...(complete ? { 최종도착: timeLabel(result.arrivalSeconds), 총소요시간: minutesLabel(result.elapsedSeconds) } : {}),
         구간: result.legs.filter(leg => leg.type !== 'wait' && (!coachNeedsCheck || leg.segmentId !== 'coach')).map(leg => ({
           이동: leg.label,
@@ -1580,7 +1580,7 @@ form.addEventListener('submit', async event => {
 
   const 계산결과 = plannerAnswerContext();
   if (!계산결과) {
-    showAnswer('먼저 확인할 것', document.getElementById('form-error').textContent);
+    showAnswer('먼저 확인할 것', '귀가 경로를 먼저 계산해 주세요.');
     return;
   }
 
